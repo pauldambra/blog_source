@@ -12,7 +12,6 @@ gem 'eventmachine'
 
 group :jekyll_plugins do
   gem 'octopress-paginate'
-  gem 'jekyll-postcss'
 end
 
 gem "webrick"

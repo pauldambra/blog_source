@@ -6,9 +6,9 @@ Uses GitHub Actions for CI so that I can use Jekyll and plugins.
 
 `npm run dev`
 
-That installs the npm and Ruby dependencies and serves the site with live reload.
+That installs the npm and Ruby dependencies, builds the CSS, and serves the site with live reload while Tailwind rebuilds the CSS on changes.
 
-To build once without a terminal attached (e.g. from a script), use `JEKYLL_ENV=production bundle exec jekyll build`. The development build starts a PostCSS server that shuts down as soon as stdin closes.
+The Tailwind source is `_css/main.css`. It builds to `assets/css/main.css`, which is not committed. To build once: `npm run css && bundle exec jekyll build`.
 
 ## spell checking
 

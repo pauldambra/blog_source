@@ -7,3 +7,4 @@ node_modules/
 vendor/
 .bundle/
 .idea/
+assets/css/main.css

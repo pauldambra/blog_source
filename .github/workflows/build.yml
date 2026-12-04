@@ -96,6 +96,8 @@ jobs:
           path: _site
           persist-credentials: false
           fetch-depth: 0
+      - name: build css
+        run: npm run css -- --minify
       - name: build site
         run: JEKYLL_ENV=production NODE_ENV=production bundle exec jekyll build --trace
       - name: upload site

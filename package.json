@@ -10,15 +10,15 @@
   "author": "pauldambra <pauldambra@gmail.com>",
   "license": "MIT",
   "scripts": {
-    "dev": "npm install && bundle install && bundle exec jekyll serve --livereload",
-    "prepare": "husky"
+    "dev": "npm install && bundle install && npm run css && (npm run css -- --watch=always & bundle exec jekyll serve --livereload)",
+    "prepare": "husky",
+    "css": "tailwindcss -i _css/main.css -o assets/css/main.css"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
     "husky": "^9.1.7",
     "lint-staged": "^16.2.7",
-    "postcss": "^8.5.34",
     "spellchecker-cli": "^7.0.2",
     "tailwindcss": "^4.3.5"
   },
