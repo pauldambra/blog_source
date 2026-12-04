@@ -1,0 +1,272 @@
+---
+layout: null
+title: Advent of Yoko
+description: a dog advent calendar
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="icon" href="/images/icons/icon-152x152.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+  {% include posthog_init.html %}
+  <style>
+    :root {
+      --ink: #1d1a16;
+      --mustard: #f2b632;
+      --collar: #e2402f;
+      --ball: #d4ec27;
+      --kibble: #9a5b2d;
+      --pool: #3ea6e8;
+      --cream: #fff3dc;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Chewy', 'Comic Sans MS', cursive;
+      color: var(--ink);
+      background-color: var(--mustard);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%231d1a16' fill-opacity='0.08' transform='rotate(-20 30 30)'%3E%3Cellipse cx='30' cy='38' rx='11' ry='9'/%3E%3Ccircle cx='17' cy='24' r='5'/%3E%3Ccircle cx='26' cy='17' r='5'/%3E%3Ccircle cx='36' cy='17' r='5'/%3E%3Ccircle cx='44' cy='25' r='5'/%3E%3C/g%3E%3Cg fill='%231d1a16' fill-opacity='0.08' transform='rotate(25 90 90)'%3E%3Cellipse cx='90' cy='98' rx='11' ry='9'/%3E%3Ccircle cx='77' cy='84' r='5'/%3E%3Ccircle cx='86' cy='77' r='5'/%3E%3Ccircle cx='96' cy='77' r='5'/%3E%3Ccircle cx='104' cy='85' r='5'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    h1 {
+      margin: 0;
+      padding: 1.5rem 1rem 0.5rem;
+      text-align: center;
+      font-weight: normal;
+      font-size: clamp(2.6rem, 9vw, 5.5rem);
+      line-height: 1;
+      color: var(--collar);
+      text-shadow: 3px 3px 0 var(--ink);
+      -webkit-text-stroke: 2px var(--ink);
+    }
+
+    h1 span { display: inline-block; }
+    h1 span:nth-child(odd) { transform: rotate(-6deg) translateY(4px); }
+    h1 span:nth-child(3n) { transform: rotate(7deg) translateY(-3px); }
+    h1 .yoko { color: var(--cream); }
+
+    .sign {
+      display: none;
+      width: max-content;
+      margin: 0.5rem auto 0;
+      padding: 0.4rem 1.2rem;
+      font-size: 1.6rem;
+      background: var(--cream);
+      border: 4px solid var(--ink);
+      border-radius: 6px;
+      box-shadow: 5px 5px 0 var(--ink);
+      transform: rotate(-3deg);
+    }
+    .sleeping .sign { display: block; }
+
+    .calendar {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+      grid-auto-rows: 96px;
+      grid-auto-flow: dense;
+      gap: 14px;
+      max-width: 980px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1rem;
+    }
+
+    .door {
+      position: relative;
+      perspective: 700px;
+      border: 4px solid var(--ink);
+      border-radius: 10px;
+      background: var(--ink);
+      box-shadow: 5px 5px 0 var(--ink);
+      padding: 0;
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+    .door.wide { grid-column: span 2; }
+    .door.tall { grid-row: span 2; }
+    .door.big { grid-column: span 2; grid-row: span 2; }
+    .door.ball, .door.ball .flap, .door.ball .inside { border-radius: 50%; }
+
+    .inside {
+      position: absolute;
+      inset: 0;
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--cream);
+      display: grid;
+      place-items: center;
+      font-size: 2.5rem;
+    }
+    .paw { width: 45%; fill: var(--kibble); opacity: 0.5; }
+    .inside img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .flap {
+      position: absolute;
+      inset: 0;
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      font-size: 2.4rem;
+      color: var(--cream);
+      -webkit-text-stroke: 1.5px var(--ink);
+      text-shadow: 2px 2px 0 var(--ink);
+      transform-origin: left center;
+      transition: transform 0.7s cubic-bezier(.5,1.6,.4,1);
+      backface-visibility: hidden;
+    }
+    .big .flap { font-size: 4.5rem; }
+    .door:nth-child(5n+1) .flap { background: var(--collar); }
+    .door:nth-child(5n+2) .flap { background: var(--pool); }
+    .door:nth-child(5n+3) .flap { background: var(--ball); }
+    .door:nth-child(5n+4) .flap { background: var(--kibble); }
+    .door:nth-child(5n) .flap { background: var(--cream); }
+    .door:nth-child(odd) .flap { transform: rotate(-1.5deg); }
+    .door:nth-child(even) .flap { transform: rotate(1deg); }
+
+    .door.open .flap { transform: rotateY(-108deg); }
+    .door.open.ball .flap { transform: scale(0) rotate(200deg); transform-origin: center; }
+
+    .door:not(.open):hover .flap { transform: rotateY(-14deg); }
+
+    .door.nope { animation: nope 0.4s; }
+    @keyframes nope {
+      20% { transform: translateX(-6px) rotate(-3deg); }
+      40% { transform: translateX(6px) rotate(3deg); }
+      60% { transform: translateX(-4px) rotate(-2deg); }
+      80% { transform: translateX(4px) rotate(1deg); }
+    }
+
+    .grr {
+      position: absolute;
+      top: -1.6rem;
+      left: 50%;
+      z-index: 2;
+      padding: 0 0.5rem;
+      font-size: 1.3rem;
+      background: var(--cream);
+      border: 3px solid var(--ink);
+      border-radius: 999px;
+      pointer-events: none;
+      animation: grr 0.9s forwards;
+    }
+    @keyframes grr {
+      from { transform: translate(-50%, 10px) scale(0.4); opacity: 1; }
+      30% { transform: translate(-50%, 0) scale(1.1); }
+      to { transform: translate(-50%, -14px) scale(1); opacity: 0; }
+    }
+
+    .zoom {
+      position: fixed;
+      inset: 0;
+      z-index: 10;
+      display: grid;
+      place-items: center;
+      padding: 1rem;
+      background: rgba(29, 26, 22, 0.85);
+      cursor: zoom-out;
+    }
+    .zoom[hidden] { display: none; }
+    .zoom img {
+      max-width: 100%;
+      max-height: 90vh;
+      border: 6px solid var(--cream);
+      border-radius: 10px;
+      transform: rotate(-2deg);
+    }
+  </style>
+</head>
+<body>
+  <h1>
+    <span>A</span><span>d</span><span>v</span><span>e</span><span>n</span><span>t</span>
+    <span>o</span><span>f</span>
+    <span class="yoko">Y</span><span class="yoko">o</span><span class="yoko">k</span><span class="yoko">o</span>
+  </h1>
+  <p class="sign">zzz... wake me in December</p>
+
+  <main class="calendar"></main>
+
+  <div class="zoom" hidden><img alt=""></div>
+
+  <script>
+    const pictures = {
+      {%- assign folder = "/images/advent-of-yoko/" -%}
+      {%- for file in site.static_files -%}
+        {%- if file.path contains folder -%}
+          "{{ file.basename | split: '-' | first | plus: 0 }}": "{{ file.path }}",
+        {%- endif -%}
+      {%- endfor -%}
+    };
+
+    const pawPrint = '<svg class="paw" viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="30" cy="40" rx="12" ry="10"/><circle cx="15" cy="24" r="6"/><circle cx="25" cy="15" r="6"/><circle cx="36" cy="15" r="6"/><circle cx="45" cy="24" r="6"/></svg>';
+
+    const doorOrder = [7, 19, 2, 12, 24, 15, 4, 21, 9, 1, 17, 11, 6, 23, 14, 3, 20, 10, 16, 5, 22, 8, 13, 18];
+    const shapes = { 24: 'big', 1: 'ball', 6: 'wide', 9: 'tall', 13: 'ball', 15: 'wide', 18: 'wide', 20: 'ball', 11: 'wide' };
+
+    const dateParam = new URLSearchParams(location.search).get('date');
+    const today = dateParam ? new Date(dateParam) : new Date();
+    const isDecember = today.getMonth() === 11;
+    const openedKey = `advent-of-yoko-${today.getFullYear()}`;
+    const opened = new Set(JSON.parse(localStorage.getItem(openedKey) || '[]'));
+
+    const canOpen = (day) => isDecember && day <= today.getDate();
+
+    if (!isDecember) document.body.classList.add('sleeping');
+
+    const calendar = document.querySelector('.calendar');
+    const zoom = document.querySelector('.zoom');
+
+    for (const day of doorOrder) {
+      const door = document.createElement('button');
+      door.className = `door ${shapes[day] || ''}`;
+      door.setAttribute('aria-label', `day ${day}`);
+      const picture = pictures[day];
+      door.innerHTML = `
+        <div class="inside">${picture ? `<img src="${picture}" alt="Yoko, day ${day}" loading="lazy">` : pawPrint}</div>
+        <div class="flap">${day}</div>`;
+
+      if (opened.has(day) && canOpen(day)) door.classList.add('open');
+
+      door.addEventListener('click', () => {
+        if (!canOpen(day)) {
+          growl(door);
+        } else if (!door.classList.contains('open')) {
+          door.classList.add('open');
+          opened.add(day);
+          localStorage.setItem(openedKey, JSON.stringify([...opened]));
+        } else if (picture) {
+          zoom.querySelector('img').src = picture;
+          zoom.hidden = false;
+        }
+      });
+
+      calendar.appendChild(door);
+    }
+
+    function growl(door) {
+      door.classList.remove('nope');
+      void door.offsetWidth;
+      door.classList.add('nope');
+      const bubble = document.createElement('span');
+      bubble.className = 'grr';
+      bubble.textContent = 'grrr';
+      door.appendChild(bubble);
+      setTimeout(() => bubble.remove(), 900);
+    }
+
+    zoom.addEventListener('click', () => { zoom.hidden = true; });
+  </script>
+</body>
+</html>
