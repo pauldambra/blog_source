@@ -226,6 +226,28 @@ description: a dog advent calendar starring Yoko
       to { transform: translate(-50%, -14px) scale(1); opacity: 0; }
     }
 
+    .remind {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin: 0 auto 3rem;
+      padding: 0.35rem 1rem;
+      font: inherit;
+      font-size: 1.3rem;
+      color: var(--ink);
+      background: var(--cream);
+      border: 2px solid var(--gold);
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .remind[hidden] { display: none; }
+    .remind svg { width: 1.2rem; fill: var(--gold); }
+    .remind:hover svg { animation: ring 0.5s; }
+    @keyframes ring {
+      25% { transform: rotate(18deg); }
+      75% { transform: rotate(-18deg); }
+    }
+
     .zoom {
       position: fixed;
       inset: 0;
@@ -259,6 +281,11 @@ description: a dog advent calendar starring Yoko
     <div class="trunk"></div>
     <div class="row presents"></div>
   </main>
+
+  <button class="remind" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.4-2h-4.8a2.5 2.5 0 0 0 2.4 2zm7-6V11a7 7 0 0 0-5.5-6.8V3a1.5 1.5 0 0 0-3 0v1.2A7 7 0 0 0 5 11v5l-2 2v1h18v-1z"/></svg>
+    remind me
+  </button>
 
   <div class="zoom" hidden></div>
 
@@ -346,6 +373,43 @@ description: a dog advent calendar starring Yoko
     }
 
     zoom.addEventListener('click', () => { zoom.hidden = true; });
+
+    const daysStillToCome = isDecember
+      ? Array.from({ length: 24 }, (_, i) => i + 1).filter((day) => day > today.getDate())
+      : Array.from({ length: 24 }, (_, i) => i + 1);
+
+    const remind = document.querySelector('.remind');
+    remind.hidden = daysStillToCome.length === 0;
+    remind.addEventListener('click', () => {
+      const file = new Blob([calendarFile(today.getFullYear(), daysStillToCome)], { type: 'text/calendar' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(file);
+      a.download = 'advent-of-yoko.ics';
+      a.click();
+    });
+
+    function calendarFile(year, days) {
+      const pageUrl = location.origin + location.pathname;
+      const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+      const pad = (n) => String(n).padStart(2, '0');
+      const events = days.flatMap((day) => [
+        'BEGIN:VEVENT',
+        `UID:advent-of-yoko-${year}-${day}@pauldambra.dev`,
+        `DTSTAMP:${stamp}`,
+        `DTSTART:${year}12${pad(day)}T080000`,
+        `DTEND:${year}12${pad(day)}T081500`,
+        `SUMMARY:Advent of Yoko - door ${day}`,
+        `URL:${pageUrl}`,
+        `DESCRIPTION:${pageUrl}`,
+        'BEGIN:VALARM',
+        'ACTION:DISPLAY',
+        `DESCRIPTION:Advent of Yoko - door ${day}`,
+        'TRIGGER:PT0M',
+        'END:VALARM',
+        'END:VEVENT',
+      ]);
+      return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//pauldambra.dev//advent-of-yoko//EN', ...events, 'END:VCALENDAR', ''].join('\r\n');
+    }
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape') zoom.hidden = true;
     });
