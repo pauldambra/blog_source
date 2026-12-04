@@ -18,7 +18,7 @@ A.K.A. No More CMS-y Admin Section?
 
 A traditional CMS framework or website has an admin section for logged in users. That section has a menu showing them which sections the user can edit and each section has a list of the pages they can edit and then the user can edit the text or upload images using a WYSIWYG editor.
 
-Don't fix it if it aint broken but... but... HTML5 includes [the `contenteditable` attribute](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Content_Editable) which makes (the text of) almost any element editable.
+Don't fix it if it ain't broken but... but... HTML5 includes [the `contenteditable` attribute](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Content_Editable) which makes (the text of) almost any element editable.
 
 If the admin section exists (in large part) to allow editing of content and editing of content can be completed in the page itself could this replace the admin section?
 
@@ -144,7 +144,7 @@ The main HTML page is then set to include that JS **when a user is logged in**
 {{/if}} {% endraw %}
 ```
 
-### <a name="edit-event-js">Monitor the page for changes</a>
+### Monitor the page for changes {#edit-event-js}
 
 The first task is to watch any contenteditable elements for changes to their content and to do _something_ when a change is detected
 
