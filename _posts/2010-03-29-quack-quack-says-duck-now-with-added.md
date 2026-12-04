@@ -8,7 +8,7 @@ category: windows-mobile
 tags: [parenting, microsoft, vb.net, ux]
 ---
 
-In a [previous post](http://mindlessramblingnonsense.blogspot.com/2009/10/quack-quack-says-duck.html) I advertised an application I'd made for WinMo to entertain my toddler.
+In a [previous post](https://mindlessramblingnonsense.blogspot.com/2009/10/quack-quack-says-duck.html) I advertised an application I'd made for WinMo to entertain my toddler.
 
 <!--alex ignore her-him-->
 Having watched her play with it and having been [reminded to K.I.S.S](http://stackoverflow.com/questions/2498609/handle-windows-mobile-click-event-so-that-it-doesnt-queue-while-my-program-is). I've fixed a bug that highlighted the difference in expectations between myself and a toddler.

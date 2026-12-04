@@ -22,7 +22,7 @@ This immediately made me worry about whether we had the right data formats (ever
 
 It turns out that the DB schema that the data is ultimately sourced from has the ID column defined as NUMBER(38).
 
-I've never really used Oracle so I had to dig around to discover that [a NUMBER(38) field can hold 99999999999999999999999999999999999999x10<sup>125</sup> as its maximum value](http://docs.oracle.com/cd/B19306_01/server.102/b14237/limits001.htm)
+I've never really used Oracle so I had to dig around to discover that [a NUMBER(38) field can hold 99999999999999999999999999999999999999x10<sup>125</sup> as its maximum value](https://docs.oracle.com/cd/B19306_01/server.102/b14237/limits001.htm)
 
 OK, that's a big number. Let's put it into context - [the ESA estimates there are something like 10<sup>22</sup>&nbsp;to 10<sup>24&nbsp;</sup>&nbsp;stars in the known universe](https://www.esa.int/Our_Activities/Space_Science/Herschel/How_many_stars_are_there_in_the_Universe)
 
@@ -34,9 +34,9 @@ These IDs are used in the MS SQL DB Schema that we're importing into so I can't 
 
 ## Representing a Vigintillion in Dot Net
 
-[A quick journey to MSDN](<http://msdn.microsoft.com/en-us/library/exx3b86w(v=vs.110).aspx>) and we can see that if we restrict ourselves to integral types then we have int and long... In short one of those will hold a lot, lot less than NUMBER(38) and the other a lot less.
+[A quick journey to MSDN](<https://msdn.microsoft.com/en-us/library/exx3b86w(v=vs.110).aspx>) and we can see that if we restrict ourselves to integral types then we have int and long... In short one of those will hold a lot, lot less than NUMBER(38) and the other a lot less.
 
-All is not lost. Since .Net 4 we have had access to [BigInteger](<http://msdn.microsoft.com/en-us/library/system.numerics.biginteger(v=vs.110).aspx>) which allows for arbitrarily large numbers.
+All is not lost. Since .Net 4 we have had access to [BigInteger](<https://msdn.microsoft.com/en-us/library/system.numerics.biginteger(v=vs.110).aspx>) which allows for arbitrarily large numbers.
 
 OK, so we can actually import the number into memory... that's a start
 
@@ -44,7 +44,7 @@ OK, so we can actually import the number into memory... that's a start
 
 Let's fire up an EF project, create an entity model with a BigInteger ID, and add a DbSet for that model to a DbContext:
 
-![huge numbers code](http://4.bp.blogspot.com/-PgeRsO_R89w/Uo-zpg99w-I/AAAAAAAAJTk/8CyZmhvxdCw/s640/HugeNumbers.PNG){: loading="lazy"}{:loading="lazy"}
+![huge numbers code](https://4.bp.blogspot.com/-PgeRsO_R89w/Uo-zpg99w-I/AAAAAAAAJTk/8CyZmhvxdCw/s640/HugeNumbers.PNG){: loading="lazy"}{:loading="lazy"}
 
 Having an integral type ID at this point and running Enable-Migrations from the console would work without complaint but with BigInteger as the Id an exception is thrown...
 
@@ -62,7 +62,7 @@ Adding the [Key] data attribute doesn't help.
 
 How about fangling the ModelBuilder directly?
 
-![huge numbers more code](http://1.bp.blogspot.com/-Sy-WWyCcbWg/Uo-1qZFYLQI/AAAAAAAAJTw/kaI76AZC15s/s1600/proton2.PNG){: loading="lazy"}{:loading="lazy"}
+![huge numbers more code](https://1.bp.blogspot.com/-Sy-WWyCcbWg/Uo-1qZFYLQI/AAAAAAAAJTw/kaI76AZC15s/s1600/proton2.PNG){: loading="lazy"}{:loading="lazy"}
 
 Progress! Kind of :
 
@@ -70,21 +70,21 @@ Progress! Kind of :
 The property 'Id' cannot be used as a key property on the entity 'HugeNumbers.Proton' because the property type is not a valid key type. Only scalar types, string and byte[] are supported key types.
 ```
 
-A negative result is still a result. So this is definitely progress! The [scalar types in SQL](https://docs.microsoft.com/en-us/sql/t-sql/data-types/decimal-and-numeric-transact-sql?view=sql-server-ver15) include [numeric](http://msdn.microsoft.com/en-us/library/ms187746.aspx) which can hold 38 digits. Huzzah! And answers the question of how to represent the ID in the database.
+A negative result is still a result. So this is definitely progress! The [scalar types in SQL](https://docs.microsoft.com/en-us/sql/t-sql/data-types/decimal-and-numeric-transact-sql?view=sql-server-ver15) include [numeric](https://msdn.microsoft.com/en-us/library/ms187746.aspx) which can hold 38 digits. Huzzah! And answers the question of how to represent the ID in the database.
 
 #### So can we have a numeric ID in EF?!
 
 So long as we can define a value type key we can have numeric in the DB. Ta da!
 
-![huge numbers even more code](http://2.bp.blogspot.com/-5kh5vIIvp0w/Uo-7LImoKqI/AAAAAAAAJUA/i4OdUD5Coxo/s1600/Capture3.PNG){: loading="lazy"}{:loading="lazy"}
+![huge numbers even more code](https://2.bp.blogspot.com/-5kh5vIIvp0w/Uo-7LImoKqI/AAAAAAAAJUA/i4OdUD5Coxo/s1600/Capture3.PNG){: loading="lazy"}{:loading="lazy"}
 
 We can enable migrations and then generate one:
 
-![huge numbers even more code](http://1.bp.blogspot.com/-KelcMu1mi6w/Uo-7cv3auqI/AAAAAAAAJUI/lVSpjAvszNU/s1600/Capture4.PNG){: loading="lazy"}{:loading="lazy"}
+![huge numbers even more code](https://1.bp.blogspot.com/-KelcMu1mi6w/Uo-7cv3auqI/AAAAAAAAJUI/lVSpjAvszNU/s1600/Capture4.PNG){: loading="lazy"}{:loading="lazy"}
 
 Wrong :
 
-Decimal has the largest precision of the .Net value types and ["only" offers 28-29 significant digits](<http://msdn.microsoft.com/en-us/library/364x0z75(v=vs.110).aspx>)
+Decimal has the largest precision of the .Net value types and ["only" offers 28-29 significant digits](<https://msdn.microsoft.com/en-us/library/364x0z75(v=vs.110).aspx>)
 
 ### Is this peculiar to Entity Framework?
 

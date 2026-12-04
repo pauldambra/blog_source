@@ -16,7 +16,7 @@ For our team's most recent retro we decided to try a new format to see how it af
 
 ## What is it?
 
-A retrospective is a practice from [XP described on the c2.wiki](http://wiki.c2.com/?IterationRetrospective) as
+A retrospective is a practice from [XP described on the c2.wiki](https://wiki.c2.com/?IterationRetrospective) as
 
 > A practice which has an XP team asking itself, at the end of each iteration : What went well ?
 > What could be improved ?

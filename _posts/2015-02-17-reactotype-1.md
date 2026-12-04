@@ -44,7 +44,7 @@ As I sat down and thought about what this would mean (writing a build script to 
 
 #### Setup
 
-I remembered [Yeoman.io](http://yeoman.io) and a quick search found a ReactJS with Gulp yeoman generator was available so I grabbed them:
+I remembered [Yeoman.io](https://yeoman.io) and a quick search found a ReactJS with Gulp yeoman generator was available so I grabbed them:
 
 ```bash 
 mkdir reactotype && cd reactotype
@@ -78,7 +78,7 @@ I like Gulp for the same reason that I prefer Rake to MSBuild. I can read & writ
 # Approach
 I started with a static HTML file and [bit-by-bit](https://github.com/pauldambra/reactotype/tags) added features using React. First rendering the table, then sorting it, then allowing sorting and filtering by year.
 
-All the code is up [on Github](https://github.com/pauldambra/reactotype).
+All the code is up [on GitHub](https://github.com/pauldambra/reactotype).
 
 So I created a module which gives out a list of `PayYear`s. 
 
@@ -136,7 +136,7 @@ module.exports = PayTable;
 
 So...
 `/** @jsx React.DOM */`
-This is so that the [JSX magic](http://facebook.github.io/react/docs/jsx-in-depth.html) can turn this into real Javascript. JSX is the thing that let's you mix HTML into your JS.
+This is so that the [JSX magic](http://facebook.github.io/react/docs/jsx-in-depth.html) can turn this into real JavaScript. JSX is the thing that let's you mix HTML into your JS.
 
 Looking at the code that creates a table row.
 
@@ -278,7 +278,7 @@ Not passed in. Not immutable. It's the, erm, well, the state.
 
 So in addition to a `render` function we add a [`getInitialState` function](https://web.archive.org/web/20150706092850/http://facebook.github.io/react/docs/component-specs.html#getinitialstate). This provides the initial state of the component. It should be idempotent - i.e. no matter how many times the component is created, all other things being equal, the initial state is the same. 
 
-I've spotted a "problem" with this... In the docs it is described as an [antipattern to assign a foo property to foo state](https://web.archive.org/web/20151123203904/http://facebook.github.io/react/tips/props-in-getInitialState-as-anti-pattern.html). You can do it but instead you should have an intialFoo property that is assigned to the foo state. That change of calling out that the link between the two is that the property is the initial value and shouldn't be mutated within the component's state seems important to being in the React mindset.
+I've spotted a "problem" with this... In the docs it is described as an [antipattern to assign a foo property to foo state](https://web.archive.org/web/20151123203904/http://facebook.github.io/react/tips/props-in-getInitialState-as-anti-pattern.html). You can do it but instead you should have an initialFoo property that is assigned to the foo state. That change of calling out that the link between the two is that the property is the initial value and shouldn't be mutated within the component's state seems important to being in the React mindset.
 
 Anyhoo, having decided that a user would be able to click on the Year column header and that interaction would sort the column and that the Year header would have a visual affordance to show the data is sortable and in which direction it currently is. This means that the initial state is the direction of the sort and the sorted data.
 

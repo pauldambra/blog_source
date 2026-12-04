@@ -92,7 +92,7 @@ The important bits here are:
 
 Using the `[contenteditable]` rule to set `position:relative` on the editable elements means we can add an element as a child with `.editable-afforance` as one of its classes. That class has a rule that sets `position:absolute` and some positioning to put the element top left (but those positions are passed in so don't need to be top left).
 
-Positioning something absolutely inside something that is positioned relatively positions the child in relation to the parent ([see - CSS is straight-forward](http://www.amazon.co.uk/gp/product/B00EZ3Y5RW/ref=as_li_ss_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=B00EZ3Y5RW&linkCode=as2&tag=mindlramblnon-21)
+Positioning something absolutely inside something that is positioned relatively positions the child in relation to the parent ([see - CSS is straight-forward](https://www.amazon.co.uk/gp/product/B00EZ3Y5RW/ref=as_li_ss_tl?ie=UTF8&camp=1634&creative=19450&creativeASIN=B00EZ3Y5RW&linkCode=as2&tag=mindlramblnon-21)
 ).
 
 Giving an element that indicates something is editable but doesn't push that editable content out of its way.

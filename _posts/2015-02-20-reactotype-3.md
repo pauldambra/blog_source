@@ -335,7 +335,7 @@ That change should have caused a message to be published and the test is subscri
 
 # But... But... Mocha can JSX?
 
-No, I found [this blog post](http://www.hammerlab.org/2015/02/14/testing-react-web-apps-with-mocha/) which borrowed [code from the Khan Academy](https://github.com/Khan/react-components/blob/7afcf35c921a2f984ddff71dead25217f8de3532/test/compiler.js) which can be passed to mocha as a compiler so that it can JSX when it needs to...
+No, I found [this blog post](https://web.archive.org/web/20150424135156/http://www.hammerlab.org/2015/02/14/testing-react-web-apps-with-mocha/) which borrowed [code from the Khan Academy](https://github.com/Khan/react-components/blob/7afcf35c921a2f984ddff71dead25217f8de3532/test/compiler.js) which can be passed to mocha as a compiler so that it can JSX when it needs to...
 
 ```JS
 var fs = require('fs'),

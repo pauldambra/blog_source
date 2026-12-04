@@ -73,7 +73,7 @@ As you train this tool, it populates a `.spelling` file so that you don't have t
 
 # Testing for inconsiderate language...
 
-[Alex](http://alexjs.com/) is a tool for catching inconsiderate or insensitive language.
+[Alex](https://alexjs.com/) is a tool for catching inconsiderate or insensitive language.
 
 There is very little cost to modifying your language (replacing "guys" with "everyone" or "his" with "their"). And compared to the cost of excluding even one person, I consider it a worthwhile thing to try to improve.
 
@@ -104,7 +104,7 @@ _posts/2010-05-08-theres-more-in-them-that-hills.md
     19:229-19:235  warning  Be careful with “failed”, it’s profane in some cases        failed          retext-profanities
     25:4-25:7  warning  Reconsider using “God”, it may be profane                           god             retext-profanities
     31:360-31:365  warning  `idiot` may be insensitive, use `foolish`, `ludicrous`, `silly` instead
-Source: http://www.autistichoya.com/p/ableist-words-and-terms-to-avoid.html
+Source: https://www.autistichoya.com/p/ableist-words-and-terms-to-avoid.html
 ```
 
 Here's another example of the importance of context but also the unthinking use of language.

@@ -22,13 +22,13 @@ When people visit the site they should understand straight away how they're supp
 
 A logo, a navigation bar, a large carousel or image area, some content in columns below, and a footer.
 
-![A random image from Google images search for 'company website' (not an endorsement](http://fc06.deviantart.net/fs70/f/2011/136/f/4/cargo_company_website_layout__by_rizmax-d3ghbws.jpg)){: loading="lazy"}{:loading="lazy"}
+![A random image from Google images search for 'company website' (not an endorsement](https://fc06.deviantart.net/fs70/f/2011/136/f/4/cargo_company_website_layout__by_rizmax-d3ghbws.jpg)){: loading="lazy"}{:loading="lazy"}
 
 There are relatively few company websites that step away from this basic design. And this site for (the hopefully fake) 'Omniclopse' isn't going to stray from this format.
 
 # Layout
 
-The site is going to use [Twitter Bootstrap](http://getbootstrap.com/) for layout and custom styling will be written with SASS instead of directly as CSS.
+The site is going to use [Twitter Bootstrap](https://getbootstrap.com/) for layout and custom styling will be written with SASS instead of directly as CSS.
 
 Twitter Bootstrap because I'm familiar with it, I can expect others to be familiar with it, and while there is a risk that the site ends up looking like every other site built with Bootstrap the intention is specifically not to worry about breaking design records - the site should aim to use a visual language that the visitor already speaks.
 
@@ -40,13 +40,13 @@ I haven't used a Handlebars view engine with Express before so I'll need to do a
 
 # So!
 
-To grab bootstrap and jQuery (which bootstrap depends on) I'll use [Bower](http://bower.io/). If you're playing along you can download them directly (but that's no fun, right).
+To grab bootstrap and jQuery (which bootstrap depends on) I'll use [Bower](https://bower.io/). If you're playing along you can download them directly (but that's no fun, right).
 
 At the terminal: `bower install bootstrap -Sa`
 
 Which downloads bootstrap into the project and adds the dependency to the Bower file.
 
-![bower screenshot](http://2.bp.blogspot.com/-baCBB1wk9v4/UydeKDfveOI/AAAAAAAANTI/biw5I8wKUGE/s1600/Screenshot+2014-03-17+20.41.27.png){: loading="lazy"}{:loading="lazy"}
+![bower screenshot](https://2.bp.blogspot.com/-baCBB1wk9v4/UydeKDfveOI/AAAAAAAANTI/biw5I8wKUGE/s1600/Screenshot+2014-03-17+20.41.27.png){: loading="lazy"}{:loading="lazy"}
 
 Bower, by default, adds everything into a bower_components directory so we tell Express about that in the Express app config:
 
@@ -80,7 +80,7 @@ exports.app = app;
 
 This requires two layout files be added to the site:
 
-![layouts file tree](http://3.bp.blogspot.com/-lLif2FbDonw/Uyd6VGPgoTI/AAAAAAAANTY/7oLoCCYcqKg/s1600/Screenshot+2014-03-17+22.41.59.png){: loading="lazy"}{:loading="lazy"}
+![layouts file tree](https://3.bp.blogspot.com/-lLif2FbDonw/Uyd6VGPgoTI/AAAAAAAANTY/7oLoCCYcqKg/s1600/Screenshot+2014-03-17+22.41.59.png){: loading="lazy"}{:loading="lazy"}
 
 Here main.handlebars is the default base layout and home.handlebars is rendered by the method that responds to the root route.
 
@@ -123,15 +123,15 @@ Typing gulp into the terminal now leaves a task running which watches for change
 
 ### The Omniclopse Brand
 
-For the imaginary company we're making a site for we can [generate a colour palette](http://colorschemedesigner.com/)
+For the imaginary company we're making a site for we can [generate a colour palette](https://colorschemedesigner.com/)
 
-![Yes, I am NOT a designer](http://1.bp.blogspot.com/-BUSdRfoR_fc/UytGol1Ni5I/AAAAAAAAPMc/pqoQv7RgnbY/s1600/Screenshot+2014-03-20+19.44.18.png){: loading="lazy"}{:loading="lazy"}
+![Yes, I am NOT a designer](https://1.bp.blogspot.com/-BUSdRfoR_fc/UytGol1Ni5I/AAAAAAAAPMc/pqoQv7RgnbY/s1600/Screenshot+2014-03-20+19.44.18.png){: loading="lazy"}{:loading="lazy"}
 
 # The Page
 
 and after a bit of fangling to build out the (admittedly ugly) page:
 
-![screenshot of the built page](http://3.bp.blogspot.com/-52O3oytmg_E/Uy7SVJgQ-JI/AAAAAAAAPg4/jNbYLNIcXI8/s1600/home-one.png){: loading="lazy"}{:loading="lazy"}
+![screenshot of the built page](https://3.bp.blogspot.com/-52O3oytmg_E/Uy7SVJgQ-JI/AAAAAAAAPg4/jNbYLNIcXI8/s1600/home-one.png){: loading="lazy"}{:loading="lazy"}
 
 The code for this page can be found [tagged on github](https://github.com/pauldambra/omniclopse/tree/v0.1) and at this point there's nothing groundbreaking (nor should there be). You can visit the site [here on Heroku](http://omniclopse-v0-1.herokuapp.com/).
 

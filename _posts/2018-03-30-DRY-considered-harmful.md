@@ -228,9 +228,9 @@ fun main(args: Array<String>) {
 
 Pretty soon after deployment disaster strikes! Barista Mike Acawfe reports
 
-> this latest software version is a disaster. It's adding lemon to hazelnut coffee and chocolate sprinkes to tea ordered with lemon.
+> this latest software version is a disaster. It's adding lemon to hazelnut coffee and chocolate sprinkles to tea ordered with lemon.
 
-ugh, I knew we should have tried that new fangled unit testing. All the code compiles but the [position of the parameters matters](http://connascence.io/position.html) in how they get from the `Coffee` and `Tea` classes to the base `Drink` class.
+ugh, I knew we should have tried that new fangled unit testing. All the code compiles but the [position of the parameters matters](https://connascence.io/position.html) in how they get from the `Coffee` and `Tea` classes to the base `Drink` class.
 
 You can fix this with more named parameters!
 
@@ -290,7 +290,7 @@ You meet a friend for coffee and, since it's on your mind, ask how they would re
 
 ## Each idea once and only once
 
-Your friend explains that [DRY isn't about code. It's about ideas!](http://wiki.c2.com/?DontRepeatYourself) The reason you're struggling is that the idea that some drinks have milk and others lemon is hidden because you've treated removing lines of code as an absolute rule.
+Your friend explains that [DRY isn't about code. It's about ideas!](https://wiki.c2.com/?DontRepeatYourself) The reason you're struggling is that the idea that some drinks have milk and others lemon is hidden because you've treated removing lines of code as an absolute rule.
 
 They offer to help you rewrite your code with that in mind.
 
@@ -418,7 +418,7 @@ Now the word milk is only in the code three times. Once when it is declared and 
 
 But there is still duplication of the idea that a drink can have ingredients added. In fact each drink has almost the same method repeated for each ingredient. All to avoid being able to put chocolate sprinkles in tea.
 
-So the _idea_ that chocolate sprinkles aren't a tea ingredient is implicit in the fact that there's no method for it. It isn't represented [once and only once](http://wiki.c2.com/?OnceAndOnlyOnce). 
+So the _idea_ that chocolate sprinkles aren't a tea ingredient is implicit in the fact that there's no method for it. It isn't represented [once and only once](https://wiki.c2.com/?OnceAndOnlyOnce). 
 
 One option is to accept any ingredient to the method but explicitly refuse ones that shouldn't be added
 
@@ -564,7 +564,7 @@ abstract class Drink {
 
 I'm still confused by Java allowing methods in interfaces. `Ingredient` can be an interface but because `Drink` wants to override `ToString` it has to be an abstract class. Without that it could be an interface too ¯\\\_(ツ)\_/¯
 
-One idea that is still implicit is that the ingredients are printed out for the barista. So let's add an `OrderPrinter` and take the need to descibe itself out of the `Drink`
+One idea that is still implicit is that the ingredients are printed out for the barista. So let's add an `OrderPrinter` and take the need to describe itself out of the `Drink`
 
 We can also take the opportunity, since we're exposing the drink's ingredients, to make them an immutable list.
 
@@ -685,4 +685,4 @@ Rules 2, 3 and 4 are in tension with each other. If I want to state every intent
 
 So, stop looking for duplicated lines of code. Stop automatically making every string a constant. And start having empathy for the future reader of your code. Leave as little of the information needed to change the code in your brain as possible by putting it in the code.
 
-[All of the code can be found on Github](https://github.com/pauldambra/dry-coffee)
+[All of the code can be found on GitHub](https://github.com/pauldambra/dry-coffee)

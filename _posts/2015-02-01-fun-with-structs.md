@@ -36,7 +36,7 @@ TLDR;
 * Do test your assumptions! Do test your code! Maybe use structs!
 * Clear names are likely to be much more important than C# performance.
 
-[A struct - What is it?](http://www.youtube.com/watch?v=TxWN8AhNER0)
+[A struct - What is it?](https://www.youtube.com/watch?v=TxWN8AhNER0)
 -----------
 
 #### Value Semantics
@@ -86,11 +86,11 @@ Console.WriteLine(first.X); //writes *10*
 
 Instead if we declare it as a struct (other than requiring a call through to the base parameterless constructor) the difference is that `var second = first` copies the data not a reference to it. As a result operations on `second` don't affect `first` so the assignment `second.X = 100;` is not reflected in `first.X`.
 
-As an aside, it is possible to "break" this difference and [this excellent article by Jon Skeet](http://jonskeet.uk/csharp/parameters.html) shows how.
+As an aside, it is possible to "break" this difference and [this excellent article by Jon Skeet](https://jonskeet.uk/csharp/parameters.html) shows how.
 
 #### Value Object
 
-The key fact about a [value object](http://martinfowler.com/bliki/ValueObject.html) is that its properties determine _what it is_, so two value objects are equal when their properties are equal. Eric Evans in [Domain-driven Design: Tackling Complexity in the Heart of Software](http://www.amazon.co.uk/Domain-driven-Design-Tackling-Complexity-Software/dp/0321125215) says "you don't care which '4' you have or which 'Q'".
+The key fact about a [value object](https://martinfowler.com/bliki/ValueObject.html) is that its properties determine _what it is_, so two value objects are equal when their properties are equal. Eric Evans in [Domain-driven Design: Tackling Complexity in the Heart of Software](https://www.amazon.co.uk/Domain-driven-Design-Tackling-Complexity-Software/dp/0321125215) says "you don't care which '4' you have or which 'Q'".
 
 So here are the tests I wrote to check my understanding of structs...
 
@@ -190,7 +190,7 @@ I can think of three.
 
 #### 1) Don't do anything
 
-Maybe leave it as structs and use variable names and some method & class extractiion refactorings to make what is happening clearer instead of leaning on the types to do that.
+Maybe leave it as structs and use variable names and some method & class extraction refactorings to make what is happening clearer instead of leaning on the types to do that.
 
 This would be fine. My feeling is that the code in question leads itself to errors because it has multiple things with the same type but different semantics being used close together. It feels like it will be easier to introduce bugs as it is - but we should always be careful so this is an option.
 

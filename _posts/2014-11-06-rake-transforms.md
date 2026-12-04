@@ -65,7 +65,7 @@ I keep rake files in a folder at the root of the solution named Build (but they 
 
 This annoys and worries me as it will need to be kept in sync as the web.config changes (say someone adds a Nuget package to the project that alters the web.config). And so this feels like a potential source of error. But...
 
-In this file any value that needs changing can be replaced with a [ruby string interpolation format placeholder thingy](http://blog.revathskumar.com/2013/01/ruby-multiple-string-substitution-in-string-template.html) (hmmm, did I give away that I don't ruby programming language much?)
+In this file any value that needs changing can be replaced with a [ruby string interpolation format placeholder thingy](https://blog.revathskumar.com/2013/01/ruby-multiple-string-substitution-in-string-template.html) (hmmm, did I give away that I don't ruby programming language much?)
 
 So...
 
@@ -78,7 +78,7 @@ So...
 # YAML
 
 YAML or YAML Ain't Markup Language is a ["human friendly data serialization
-  standard for all programming languages."](http://www.yaml.org/). There's more to learn about [yaml in ruby here](http://yaml4r.sourceforge.net/doc/)
+  standard for all programming languages."](https://www.yaml.org/). There's more to learn about [yaml in ruby here](http://yaml4r.sourceforge.net/doc/)
 
 For each build config add a yaml file. In this example case I added a release.yaml file to the Build/templates folder:
 

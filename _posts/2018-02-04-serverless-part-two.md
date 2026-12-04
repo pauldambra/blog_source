@@ -93,7 +93,7 @@ EventsTable:
 
 "[In DynamoDB, tables, items, and attributes are the core components that you work with. A table is a collection of items, and each item is a collection of attributes. DynamoDB uses primary keys to uniquely identify each item in a table and secondary indexes to provide more querying flexibility.](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html)"
 
-There are two types of primary key in dynamodb. And this is the first design decision which will need validation in future. In fact in a "real" project this would need a [lightweight architecture decision record](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions). So let's add one [here](https://github.com/pauldambra/visit-plannr/blob/0d563ec26c7fd7920c1da5f1e67d1f70693016d5/doc/ladr/0002-dynamodb-composite-primary-key-design.md).
+There are two types of primary key in dynamodb. And this is the first design decision which will need validation in future. In fact in a "real" project this would need a [lightweight architecture decision record](https://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions). So let's add one [here](https://github.com/pauldambra/visit-plannr/blob/0d563ec26c7fd7920c1da5f1e67d1f70693016d5/doc/ladr/0002-dynamodb-composite-primary-key-design.md).
 
 The first kind of primary key in DynamoDB is having only a partition key. The partition key is hashed and determines where on physical storage the item is placed. The partition key must be unique.
 

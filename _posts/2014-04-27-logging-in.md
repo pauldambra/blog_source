@@ -20,7 +20,7 @@ This was the first part of the process which felt 'hard' so where I've felt the 
 
 Passport
 --------
-With an eye to future expansion of what authentication the site may do the choice of technology for managing login is a [Node module called PassPort](http://passportjs.org/). PassportJS is a flexible and modular authentication middleware foor NodeJs. 
+With an eye to future expansion of what authentication the site may do the choice of technology for managing login is a [Node module called PassPort](https://passportjs.org/). PassportJS is a flexible and modular authentication middleware for NodeJs. 
 
 Initially the site will only support logging in using users stored in the database but Passport once setup is extendable to allow login via oauth, openid, twitter, facebook, and more. Passport uses Strategies to manage the login process.
 

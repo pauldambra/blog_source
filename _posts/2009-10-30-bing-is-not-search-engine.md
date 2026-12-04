@@ -26,7 +26,7 @@ That used to be the download page for BDD 2007 on Microsoft's site.
 
 The first hit from the same string on Bing.com is:
 
-`http://technet.microsoft.com/en-us/desktopdeployment/default.aspx`
+`https://technet.microsoft.com/en-us/desktopdeployment/default.aspx`
 
 That's not the BDD 2007 page and I can't even see a BDD link on there.
 

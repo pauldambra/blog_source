@@ -14,7 +14,7 @@ This post is part of a series where I'm hoping to prove to myself that building 
 
 # Browserstack
 
-I love [Browserstack's awesome service](http://www.browserstack.com/). It allows you to test your websites on different browsers and operating systems. Helping reduce the need to have access to physical devices for testing and reproducing bugs.
+I love [Browserstack's awesome service](https://www.browserstack.com/). It allows you to test your websites on different browsers and operating systems. Helping reduce the need to have access to physical devices for testing and reproducing bugs.
 
 # Selenium WebDriver
 
@@ -22,9 +22,9 @@ BrowserStack allow automation using a Selenium web driver. You can access this w
 
 <!--more-->
 
-However, after a couple of hours trying to write tests following [the documentation](http://www.browserstack.com/automate/node) and attacking Google I wasn't getting very far. I was able to run tests on Browserstack and take screenshots to prove the page was loaded but I couldn't assert against the page. Frustration had begun to build!
+However, after a couple of hours trying to write tests following [the documentation](https://www.browserstack.com/automate/node) and attacking Google I wasn't getting very far. I was able to run tests on Browserstack and take screenshots to prove the page was loaded but I couldn't assert against the page. Frustration had begun to build!
 
-I haven't used Selenium before and I didn't grok how to assert against the page. I'm sure it was how I was reading the documentation but I wasn't moving forward. And then I discovered [nightwatch](http://nightwatchjs.org/) (by reading to the end of the documentation but still...)
+I haven't used Selenium before and I didn't grok how to assert against the page. I'm sure it was how I was reading the documentation but I wasn't moving forward. And then I discovered [nightwatch](https://nightwatchjs.org/) (by reading to the end of the documentation but still...)
 
 # Nightwatch
 

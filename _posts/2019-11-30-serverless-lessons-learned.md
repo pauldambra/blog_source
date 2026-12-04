@@ -86,15 +86,15 @@ To aid some of the below...
 
 ## Technical Debt
 
-Most teams call an awful lot of things ["technical debt"](http://wiki.c2.com/?TechnicalDebt). I like to restrict it to one particular thing... decisions we made _on purpose_ to do something with a poor level of technical correctness because it let's us get to production faster. Technical debt is not a bad thing - so long as you are disciplined about replacing the bad thing with a better version once you've proven the need for it.
+Most teams call an awful lot of things ["technical debt"](https://wiki.c2.com/?TechnicalDebt). I like to restrict it to one particular thing... decisions we made _on purpose_ to do something with a poor level of technical correctness because it let's us get to production faster. Technical debt is not a bad thing - so long as you are disciplined about replacing the bad thing with a better version once you've proven the need for it.
 
 ## Accidental Complexity
 
-A lot of teams call this "technical debt" without distinguishing it from "technical debt". Accidental complexity (defined by Brooks in 1986 in the ["No Silver Bullet"](http://worrydream.com/refs/Brooks-NoSilverBullet.pdf) paper) is complexity that we add that doesn't need to be in the system. As distinct from essential complexity that does need to be in the system.
+A lot of teams call this "technical debt" without distinguishing it from "technical debt". Accidental complexity (defined by Brooks in 1986 in the ["No Silver Bullet"](https://worrydream.com/refs/Brooks-NoSilverBullet.pdf) paper) is complexity that we add that doesn't need to be in the system. As distinct from essential complexity that does need to be in the system.
 
 E.g. we wrote a tax processor which handles complex tax rules... and we wrote our own queueing software to do it. The essential complexity of the tax rules might be swamped by the accidental complexity of the home grown queue.
 
-Or we repurposed the existing Oracle analytical DB to support our website because it already handled the complex business logic. The essential business logic complexity might be outweighed by the workrarounds needed to make an analytical DB look like an online transaction processing DB.
+Or we repurposed the existing Oracle analytical DB to support our website because it already handled the complex business logic. The essential business logic complexity might be outweighed by the workarounds needed to make an analytical DB look like an online transaction processing DB.
 
 (not that I've been burned by inheriting decisions that look like either of those two ;))
 

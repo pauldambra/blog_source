@@ -193,7 +193,7 @@ timer = setTimeout(omniclopse.onContentEdited($(this)[0]), 500);
 
 Because the second version has brackets against the function name JS evaluates the function as soon as it parses it which isn't what we want to happen.
 
-This is definitely what qualifies as an [ID-10T](http://en.wikipedia.org/wiki/User_error) problem.
+This is definitely what qualifies as an [ID-10T](https://en.wikipedia.org/wiki/User_error) problem.
 
 What this meant was as soon as the HTML changed and even while the user is still typing the system starts to update. That wasn't the desired behaviour!
 

@@ -83,7 +83,7 @@ Sometimes you start what you think is a quick task. And discover it isn't. You s
 
 <!--alex ignore ball-->
 
-[Foote and Yoder propose that all architectures become a big ball of mud.](http://www.laputan.org/mud/) It's a great paper. I suggest that software always ends up looking like the home of a hoarder.
+[Foote and Yoder propose that all architectures become a big ball of mud.](https://www.laputan.org/mud/) It's a great paper. I suggest that software always ends up looking like the home of a hoarder.
 
 ![a picture of a hoarders room, very messy, with piles of things](/images/Hoarding_living_room.jpeg){: loading="lazy"}{:loading="lazy"}
 

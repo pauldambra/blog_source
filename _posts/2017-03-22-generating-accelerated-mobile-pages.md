@@ -178,7 +178,7 @@ Currently the AMP validator considers including an unnecessary script a warning 
 
 All styles are included in the head in the `<style amp-custom/>` element. It was found to be easier to load all styles that way _even on non-AMP pages_. There was no measurable difference in page rendering with styles in a linked stylesheet versus in a style tag in the head.
 
-Previously the site used [bootstrap v3](http://getbootstrap.com/) for styling (which is burned into my muscle memory). But assessing how much of bootstrap was being used (hardly any) vs. how much was being copied into the head of the page (oodles) for AMP made bootstrap a difficult choice to keep.
+Previously the site used [bootstrap v3](https://getbootstrap.com/) for styling (which is burned into my muscle memory). But assessing how much of bootstrap was being used (hardly any) vs. how much was being copied into the head of the page (oodles) for AMP made bootstrap a difficult choice to keep.
 
 [Bootstrap is MIT licensed](https://github.com/twbs/bootstrap/blob/9c469cd0e8abaac19c163622ed68b6783dfa366c/LICENSE) so only the used styles were copied into the site's scss file. Mixed in with the custom styles there are only c400 lines of styles.
 

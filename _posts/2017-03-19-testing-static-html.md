@@ -102,7 +102,7 @@ Running ["HtmlCheck", "FaviconCheck", "ImageCheck", "LinkCheck", "ScriptCheck", 
 Checking 310 external links...
 Ran on 55 files!
 - _site/2017/testing-static-sites.html
-  *  External link http://pauldambra.github.io/2017/testing-static-sites.html failed: 404 No error
+  *  External link https://pauldambra.github.io/2017/testing-static-sites.html failed: 404 No error
   *  External link http://pauldambra.github.io/amp/2017/testing-static-html failed: 404 No error
   *  image foo.png does not have an alt attribute (line 678)
   *  internal image foo.png does not exist (line 678)
@@ -123,7 +123,7 @@ Three of these were expected:
  Interestingly this also reveals a bug in the setup. 
 
 ```
-  *  External link http://pauldambra.github.io/2017/testing-static-sites.html failed: 404 No error
+  *  External link https://pauldambra.github.io/2017/testing-static-sites.html failed: 404 No error
   *  External link http://pauldambra.github.io/amp/2017/testing-static-html failed: 404 No errors
 ```
 

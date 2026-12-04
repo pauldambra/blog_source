@@ -10,7 +10,7 @@ tags: [language, names, ddd, misunderstandings, agilemanc]
 
 <!--alex ignore dick --->
 
-I've spent a great first day at [Agile Manchester 2017](http://agilemanchester.net/2017/). One of the slides at a talk from [Anna Dick](https://twitter.com/Dixi_chick) was the stand-out point of the day for me.
+I've spent a great first day at [Agile Manchester 2017](https://agilemanchester.net/2017/). One of the slides at a talk from [Anna Dick](https://twitter.com/Dixi_chick) was the stand-out point of the day for me.
 
 "Find a common language, don't rely on agile jargon"
 

@@ -54,7 +54,7 @@ Proof, in other words, if proof be need be.
 
 Wikipedia has a reasonable definition of a Web CMS (right now at least) as:
 
-> A web content management system (WCMS)<sup>[1](http://en.m.wikipedia.org/wiki/Web_content_management_system#cite_note-1)</sup> is a software system that provides website authoring, collaboration, and administration tools designed to allow users with little knowledge of web programming languages or markup languages to create and manage website content with relative ease. A robust WCMS provides the foundation for collaboration, offering users the ability to manage documents and output for multiple author editing and participation.
+> A web content management system (WCMS)<sup>[1](https://en.m.wikipedia.org/wiki/Web_content_management_system#cite_note-1)</sup> is a software system that provides website authoring, collaboration, and administration tools designed to allow users with little knowledge of web programming languages or markup languages to create and manage website content with relative ease. A robust WCMS provides the foundation for collaboration, offering users the ability to manage documents and output for multiple author editing and participation.
 
 > Most systems use a content repository or a database to store page content, metadata, and other information assets that might be needed by the system.
 

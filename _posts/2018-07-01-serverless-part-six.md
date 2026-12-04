@@ -36,7 +36,7 @@ Most systems only save that final data and throw away all the other lovely infor
 
 #### ReadModels are Projections are ReadModels
 
-If you're familiar with SQL then you've typed something like `Select name, thing, clink, andStuff from myTable` before now. That list of properties is the [projection](http://cqrs.wikidot.com/doc:projection). The structural representation of the data in the store that will be the query result.
+If you're familiar with SQL then you've typed something like `Select name, thing, clink, andStuff from myTable` before now. That list of properties is the [projection](https://cqrs.wikidot.com/doc:projection). The structural representation of the data in the store that will be the query result.
 
 Since a read model is a representation of the data that is provided for one or more reads or queries then a read model is a projection.
 
@@ -58,7 +58,7 @@ The `destination` stored to DynamoDB is our read model but in the beauty of an e
 
 Because the system is event driven we know whether the data has changed so we have an hook for cache invalidation. That means the system can generate HTML whenever the set of destinations changes.
 
-The handler should look familar now:
+The handler should look familiar now:
 
 ```javascript
 const AWS = require("aws-sdk");

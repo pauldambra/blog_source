@@ -50,7 +50,7 @@ You might worry about acting on anecdotal evidence, and you should test and meas
 
 It is super powerful to get users to show you what they mean. 
 
-If you're interviewing someone and they say "I wish your software let me do Y" (sometimes the software already does do that). The amazing [Neil Kakkar](http://neilkakkar.com/) would ask "can you show me where you'd look in the UI to do that?"
+If you're interviewing someone and they say "I wish your software let me do Y" (sometimes the software already does do that). The amazing [Neil Kakkar](https://neilkakkar.com/) would ask "can you show me where you'd look in the UI to do that?"
 
 Whether the feature exists or not already, you now know what the UI for discovering it might look like. 
 

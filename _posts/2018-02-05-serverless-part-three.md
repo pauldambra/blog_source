@@ -92,7 +92,7 @@ module.exports = {
 };
 ```
 
-This module exposes a connect method that lazily initializes the db client.
+This module exposes a connect method that lazily initialises the db client.
 
 SAM local sets an AWS_SAM_LOCAL environment variable so the code checks for that and if it is present sets the endpoint URL to `http://dynamodb:8000`. This is the container name and the port it exposes.
 
@@ -100,7 +100,7 @@ For the production code you don't need to set any endpoint and can let lambda fi
 
 # The propose destination handler
 
-The handler should act as a [composition root](http://blog.ploeh.dk/2011/07/28/CompositionRoot/). It creates the application's object graph and lets the parts do the work. This allows unit tests to inject fakes. If those tests were to exercise the handler directly the code would run the `dynamoDbClient` and timeout waiting for dynamodb.
+The handler should act as a [composition root](https://blog.ploeh.dk/2011/07/28/CompositionRoot/). It creates the application's object graph and lets the parts do the work. This allows unit tests to inject fakes. If those tests were to exercise the handler directly the code would run the `dynamoDbClient` and timeout waiting for dynamodb.
 
 The handler ends up looking like this:
 

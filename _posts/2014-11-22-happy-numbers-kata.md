@@ -8,7 +8,7 @@ category: kata
 tags: [c#, kata, tdd, learning]
 ---
 
-I love C# but while we're trying to beat our deployment process into submission at work I'm only really writing Ruby and Powershell. So when a [few](http://silkandspinach.net/2014/11/08/the-happy-numbers-kata/), [different](http://silkandspinach.net/2014/11/13/happy-numbers-again-spoilers/) [articles](http://www.ryanwgough.com/blog/happy_numbers.html) about the Happy Numbers kata turned up on my twitter feed and I found myself with a large whisky and a sleeping family I thought I'd have a go.
+I love C# but while we're trying to beat our deployment process into submission at work I'm only really writing Ruby and PowerShell. So when a [few](http://silkandspinach.net/2014/11/08/the-happy-numbers-kata/), [different](http://silkandspinach.net/2014/11/13/happy-numbers-again-spoilers/) [articles](http://www.ryanwgough.com/blog/happy_numbers.html) about the Happy Numbers kata turned up on my twitter feed and I found myself with a large whisky and a sleeping family I thought I'd have a go.
 
 The Happy Numbers kata is defined as
 
@@ -22,7 +22,7 @@ The Happy Numbers kata is defined as
 
 <!--more-->
 
-There is more info on [what a Happy Number is on wikipedia](http://en.wikipedia.org/wiki/Happy_number).
+There is more info on [what a Happy Number is on wikipedia](https://en.wikipedia.org/wiki/Happy_number).
 
 The second link [above](http://silkandspinach.net/2014/11/13/happy-numbers-again-spoilers/) has some spoilers in. Particularly that the order of the numbers doesn't matter, and that zeroes don't matter. I did previously rediscover that the order that you add numbers doesn't matter when working on some insurance software a few years back (although it took me a while :annoyedwithselfemoticon:) so let's be kind to me and assume I'd have got there on my own if I hadn't read the article first (although it was a _large_ whisky).
 
@@ -44,7 +44,7 @@ I realised that I really like Ruby's having a question mark on methods that retu
 And that the sensible public API was a call to `IsAHappyNumber` directly on the integer so I could crank out a large test.
 
 ```c# 
-// Taken from http://oeis.org/A007770
+// Taken from https://oeis.org/A007770
 private static readonly int[] HappyNumbersUpTo1000 =
 {
     1, 7, 10, 13, 19, 23, 28, 31, 32, 44, 49, 68, 70, 79, 82, 86, 91, 94, 97, 100, 103, 109, 129, 130, 133, 139,
@@ -222,7 +222,7 @@ Switching to a string key for the short-cut dictionary had, as could be expected
 Removing zeroes from the digits array didn't have much impact - presumably because calculating the square of zero isn't very expensive.
 
 # Can this be improved?
-Processing two million numbers in five seconds is pretty good but I wondered if this could be improved on with some of the fangling available in the [TPL library](http://msdn.microsoft.com/en-us/library/dd460717(v=vs.110).aspx).
+Processing two million numbers in five seconds is pretty good but I wondered if this could be improved on with some of the fangling available in the [TPL library](https://msdn.microsoft.com/en-us/library/dd460717(v=vs.110).aspx).
 
 First lesson here was that I don't get the TPL at all... _at all_
 

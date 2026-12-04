@@ -24,7 +24,7 @@ Also, this means there is some information or some decision that has been taken 
 
 # Can it be better?
 
-Well, C# (as well as other languages) allows [named parameters](http://msdn.microsoft.com/en-gb/library/dd264739.aspx) so this `Thingy` could be instantiated by using
+Well, C# (as well as other languages) allows [named parameters](https://msdn.microsoft.com/en-gb/library/dd264739.aspx) so this `Thingy` could be instantiated by using
 
 ```csharp 
 	var thingy = new Thingy(_someDependency, disableUnexpectedBehaviour: false);
@@ -36,7 +36,7 @@ However, the next time someone writes code that uses a `Thingy` they don't have 
 
 # Static Factory Method
 
-It is possible to hide the constructor and provide [static factory methods](http://refactoring.com/catalog/replaceConstructorWithFactoryMethod.html) to create and return instances. Where there is more than one way to construct the object more than one factory method can be provided to clarify this difference.
+It is possible to hide the constructor and provide [static factory methods](https://refactoring.com/catalog/replaceConstructorWithFactoryMethod.html) to create and return instances. Where there is more than one way to construct the object more than one factory method can be provided to clarify this difference.
 
 These are my latest obsession - so I recommend taking the time to jump to the declaration of `Thingy` and do something like this:
 

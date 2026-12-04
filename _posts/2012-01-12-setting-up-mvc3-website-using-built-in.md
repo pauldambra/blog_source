@@ -31,7 +31,7 @@ Now my `web.config` looks like this (edited out parts I haven't touched for some
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   For more information on how to configure your ASP.NET application, please visit
-  http://go.microsoft.com/fwlink/?LinkId=152368
+  https://go.microsoft.com/fwlink/?LinkId=152368
   -->
 <configuration>
   <connectionStrings>
@@ -80,13 +80,13 @@ Now start a debug session for the web app. Click logon. Click Register. Fill in 
 
 You can see the new SQL CE database and have a look at the schema. The Memberships and Users tables have a new row. The new user.
 
-![ssms screenshots](http://4.bp.blogspot.com/-w1VYrhrRydw/Tw7Aak9b3tI/AAAAAAAAAWw/dQllCHJ7Qjo/s1600/new-sdf-file.PNG){: loading="lazy"}{:loading="lazy"}
+![ssms screenshots](https://4.bp.blogspot.com/-w1VYrhrRydw/Tw7Aak9b3tI/AAAAAAAAAWw/dQllCHJ7Qjo/s1600/new-sdf-file.PNG){: loading="lazy"}{:loading="lazy"}
 
-![ssms screenshots](http://2.bp.blogspot.com/-y4bJjVXY8js/Tw7AcoHn8lI/AAAAAAAAAW4/hnLZO6ShvaQ/s1600/schema.PNG){: loading="lazy"}{:loading="lazy"}
+![ssms screenshots](https://2.bp.blogspot.com/-y4bJjVXY8js/Tw7AcoHn8lI/AAAAAAAAAW4/hnLZO6ShvaQ/s1600/schema.PNG){: loading="lazy"}{:loading="lazy"}
 
-![ssms screenshots](http://2.bp.blogspot.com/-tkP3-E66KgQ/Tw7Ad9z8n1I/AAAAAAAAAXA/Vcu-JkjCZrc/s1600/memberships.PNG){: loading="lazy"}{:loading="lazy"}
+![ssms screenshots](https://2.bp.blogspot.com/-tkP3-E66KgQ/Tw7Ad9z8n1I/AAAAAAAAAXA/Vcu-JkjCZrc/s1600/memberships.PNG){: loading="lazy"}{:loading="lazy"}
 
-![ssms screenshots](http://1.bp.blogspot.com/-Q83_Po9kXN4/Tw7AfVHsCcI/AAAAAAAAAXI/AvdnqwrMTvA/s1600/users-table.PNG){: loading="lazy"}{:loading="lazy"}
+![ssms screenshots](https://1.bp.blogspot.com/-Q83_Po9kXN4/Tw7AfVHsCcI/AAAAAAAAAXI/AvdnqwrMTvA/s1600/users-table.PNG){: loading="lazy"}{:loading="lazy"}
 
 Hurrah - all the information you'll ever need is collected.
 
@@ -195,11 +195,11 @@ _and_ finally edit the view to add an editor field for the new property. (I'll l
 
 Now we can go back to the Register page
 
-![register page](http://2.bp.blogspot.com/-TZWnNTSKRvY/Tw7HgUSY_jI/AAAAAAAAAXQ/zFssEVG51_4/s1600/new+registration+form+bit.PNG){: loading="lazy"}{:loading="lazy"}
+![register page](https://2.bp.blogspot.com/-TZWnNTSKRvY/Tw7HgUSY_jI/AAAAAAAAAXQ/zFssEVG51_4/s1600/new+registration+form+bit.PNG){: loading="lazy"}{:loading="lazy"}
 
 Register and then have a look in the profile table.
 
-![profile table](http://4.bp.blogspot.com/-oKVRwA7UVxM/Tw7Hnkm1AfI/AAAAAAAAAXY/hHvXOXRF3ug/s1600/persistedproperty.PNG){: loading="lazy"}{:loading="lazy"}
+![profile table](https://4.bp.blogspot.com/-oKVRwA7UVxM/Tw7Hnkm1AfI/AAAAAAAAAXY/hHvXOXRF3ug/s1600/persistedproperty.PNG){: loading="lazy"}{:loading="lazy"}
 
 Ta da!
 
@@ -209,8 +209,8 @@ Honestly, it feels messy and since at this point if there's a need for any data 
 
 <!--alex ignore he-she her-him--->
 
-Having gone away and checked some code committed on another project by the lovely [OrangeTentacle](http://www.orangetentacle.co.uk/) that's what he's done. So having figured it out for myself I'll probably go and crib off that much tidier code
+Having gone away and checked some code committed on another project by the lovely [OrangeTentacle](https://www.orangetentacle.co.uk/) that's what he's done. So having figured it out for myself I'll probably go and crib off that much tidier code
 
 Additional Reading:
 
-[`Simple.Web.Providers` announcement](http://www.hanselman.com/blog/IntroducingSystemWebProvidersASPNETUniversalProvidersForSessionMembershipRolesAndUserProfileOnSQLCompactAndSQLAzure.aspx)
+[`Simple.Web.Providers` announcement](https://www.hanselman.com/blog/IntroducingSystemWebProvidersASPNETUniversalProvidersForSessionMembershipRolesAndUserProfileOnSQLCompactAndSQLAzure.aspx)
