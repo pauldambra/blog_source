@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "lts/*"
-      - uses: dorny/paths-filter@v2
+      - uses: dorny/paths-filter@v3
         id: text-changes
         with:
           list-files: shell
@@ -40,7 +40,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-      - uses: dorny/paths-filter@v2
+      - uses: dorny/paths-filter@v3
         id: image-changes
         with:
           filters: |

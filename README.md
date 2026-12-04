@@ -1,23 +1,15 @@
 My super-good awesome-fun blog
 
-Uses Github actions for CI so that I can use Jekyll and plugins.
+Uses GitHub Actions for CI so that I can use Jekyll and plugins.
 
-Livereload is built-in to Jekyll 3.7+ so it no longer uses guard
+## to run
 
-## to run:
+`npm run dev`
 
-`npm install postcss && bundle install && bundle exec jekyll serve --livereload`
+That installs the npm and Ruby dependencies and serves the site with live reload.
 
-## Manual Spell checking runs
+To build once without a terminal attached (e.g. from a script), use `JEKYLL_ENV=production bundle exec jekyll build`. The development build starts a PostCSS server that shuts down as soon as stdin closes.
 
-Uses "markdown spellchecker" - an awesome tool. To run it in its interactive mode:
+## spell checking
 
-```bash
- node_modules/.bin/mdspell _posts/*.md \
-  --en-gb \
-  --ignore-numbers \
-  --ignore-acronyms \
-  --no-suggestions
-  ```
-  
-  attempt 1
+A pre-commit hook spell checks changed posts with `spellchecker-cli`. Add real words it doesn't know to `.dictionary`.

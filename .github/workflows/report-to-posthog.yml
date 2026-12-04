@@ -8,7 +8,7 @@ on:
 jobs:
     report-pr-age:
         name: Report PR to PostHog
-        runs-on: ubuntu-20.04
+        runs-on: ubuntu-latest
         if: github.event.pull_request.merged == true
         steps:
             - name: Report PR to PostHog
