@@ -132,7 +132,7 @@ Here there are three rules that set a cycling box shadow inside and outside of t
 And here is a codepen so you can play with the CSS that generates the effect
 
 <p data-height="129" data-theme-id="7380" data-slug-hash="gIseG" data-default-tab="result" class='codepen'>See the Pen <a href='https://codepen.io/pauldambra/pen/gIseG/'>gIseG</a> by Paul D'Ambra (<a href='https://codepen.io/pauldambra'>@pauldambra</a>) on <a href='https://codepen.io'>CodePen</a>.</p>
-<script async src="//codepen.io/assets/embed/ei.js"></script>
+<script async src="https://codepen.io/assets/embed/ei.js"></script>
 
 {% else %}
 

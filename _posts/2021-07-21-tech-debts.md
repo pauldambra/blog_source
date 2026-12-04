@@ -182,7 +182,7 @@ Equally, watch out for _never_ replacing decisions you've outgrown. There's a lo
 
 ## What is it?
 
-Because of how the brain works, the people that made a thing in a particular way are often too slow to accept they should have made it a different way (see [Things we did that we no longer like]()). And, people that are fresh to the thing are often too quick to suggest that it should have been made in a different way. Not being present when the context forced your hand, or when mistakes were made, mean you are less willing to accept the current state.
+Because of how the brain works, the people that made a thing in a particular way are often too slow to accept they should have made it a different way (see [Things we did that we no longer like](#2-things-we-did-that-we-no-longer-like)). And, people that are fresh to the thing are often too quick to suggest that it should have been made in a different way. Not being present when the context forced your hand, or when mistakes were made, mean you are less willing to accept the current state.
 
 ## How do we react?
 

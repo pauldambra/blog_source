@@ -3,7 +3,7 @@
     {{toot.text | newline_to_br}}
     <div class="flex flex-row flex-wrap justify-start gap-4"> 
     {% for image in toot.images %}
-        <img src="{{image}}" class="max-w-sm w-1/2 h-auto m-0 rounded drop-shadow-md" loading="lazy">
+        <img src="{{image}}" alt="screenshot from the thread" class="max-w-sm w-1/2 h-auto m-0 rounded drop-shadow-md" loading="lazy">
     {% endfor %}
     </div>
     {% for video in toot.videos %}

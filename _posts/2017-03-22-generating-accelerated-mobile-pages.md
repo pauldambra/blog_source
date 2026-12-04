@@ -24,7 +24,7 @@ tags: [series, blog, recursion, AMP, jekyll]
 
 [AMP or Accelerated Mobile Pages](https://www.ampproject.org/learn/overview/) is a Google-backed project that allows you to use restricted HTML to delivery static content quickly. Since AMP HTML is restricted it isn't a fit for every site.
 
-Since this blog is published as static HTML articles it is a good candidate for publishing an AMP version. An open source AMP jekyll plugin was amended to add AMP versions of pages.
+Since this blog is published as static HTML articles it is a good candidate for publishing an AMP version. An open source AMP Jekyll plugin was amended to add AMP versions of pages.
 
 The major discovery was that the validation tooling around AMP is awesome. Compare that to Facebook Instant Articles where there is almost no validation tooling (that I could discover at least)...
 
@@ -220,7 +220,7 @@ So far so straightforward
 
 Jekyll [generators](https://jekyllrb.com/docs/plugins/#generators) run as part of Jekyll's build and "create additional content based on your own rules".
 
-This generator is almost exactly the same as found on Github.
+This generator is almost exactly the same as found on GitHub.
 
 ```ruby
 require 'thread'
@@ -245,7 +245,7 @@ require 'thwait'
 end
 ```
 
-For each of the posts in the site this initializes an `AmpPost` as a copy of that non AMP post and adds that new post into an amp folder in the output.
+For each of the posts in the site this initialises an `AmpPost` as a copy of that non AMP post and adds that new post into an amp folder in the output.
 
 Site build was taking around 18 seconds after adding this generator (and the image and twitter filters). Amending the generator so that it creates a new thread for each AmpPost and then waits for all of those threads to finish reduce build time to around 7 seconds!
 
@@ -303,7 +303,7 @@ If you want to embed a tweet in a blog post (and I, for my sins, often do) then 
 <script
   async=""
   defer=""
-  src="//platform.twitter.com/widgets.js"
+  src="https://platform.twitter.com/widgets.js"
   charset="utf-8"
 ></script>
 ```
@@ -335,7 +335,7 @@ AMP insists this element has a known height and width so that has to be manually
   <script
     async=""
     defer=""
-    src="//platform.twitter.com/widgets.js"
+    src="https://platform.twitter.com/widgets.js"
     charset="utf-8"
   ></script>
 </div>

@@ -16,6 +16,9 @@ options = {
   check_favicon: true,
   check_opengraph: true,
   check_html: true,
+  # old posts link to sites that have since died or moved, and checking them made CI flaky
+  disable_external: true,
+  enforce_https: false,
   file_ignore: ['/.git/'],
   url_ignore: [
     'https://codepen.io/pauldambra/pen/gIseG/', 

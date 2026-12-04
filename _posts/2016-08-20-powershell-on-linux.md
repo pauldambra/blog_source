@@ -1,20 +1,20 @@
 ---
-title: "Powershell on Linux"
+title: "PowerShell on Linux"
 layout: "post"
 permalink: "/powershell-on-linux.html"
 date: "2016-08-28 09:55:00"
-description: "initial investigation of powershell on linux"
+description: "initial investigation of PowerShell on Linux"
 category: software-engineering
 tags: [learning, powershell, bash, linux, python]
 ---
 
-MS have open-sourced [powershell](https://github.com/PowerShell/PowerShell) and made it work on many platforms. Kudos to them - I'm loving the "new MS".
+MS have open-sourced [PowerShell](https://github.com/PowerShell/PowerShell) and made it work on many platforms. Kudos to them - I'm loving the "new MS".
 
-I've never really _got_ powershell. Although it's definitely an improvement on vbscript so I have used it when I've needed to automate windows. 
+I've never really _got_ PowerShell. Although it's definitely an improvement on vbscript so I have used it when I've needed to automate windows. 
 
 But as a task approaches some ill-defined level of complexity I switch to C#, Ruby, or Node rather than writing a script. Not that those are the only options but I don't know Perl, or Python, or $yourFavouriteTool.
 
-As a result I have barely written any Powershell on Windows and, as I've done more work on Linux over the last few years, I've also barely written any bash.
+As a result I have barely written any PowerShell on Windows and, as I've done more work on Linux over the last few years, I've also barely written any bash.
 
 So, while I think it's a good thing that MS are opening up and releasing cross platform tools I was underwhelmed. But...
 
@@ -24,7 +24,7 @@ So, while I think it's a good thing that MS are opening up and releasing cross p
 
 <div class="tweet-wrapper" data-width="292" data-height="350">
   <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/dhobsd">@dhobsd</a> It&#39;s hard to fit in 140 chars, but powershell is an incredible improvement over unix shells and is generally amazingsauce.</p>&mdash; @jordansissel (@jordansissel) <a href="https://twitter.com/jordansissel/status/766879364289957892">August 20, 2016</a></blockquote>
-<script async defer src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async defer src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </div>
 
 I thought I'd spend some time to compare the two.
@@ -313,7 +313,7 @@ The POSIX definition states that a file ends with an empty line (see [this aweso
 
 ## So What?
 
-You can see the code I ran [on github](https://github.com/pauldambra/bash_vs_powershell). Both powershell and bash are pretty new for me (for anything beyond trivial tasks). Also, I can count on the fingers of one hand the number of times I've had to directly process a large file like this so I might be doing something naive. As a result I'd really welcome feedback! 
+You can see the code I ran [on github](https://github.com/pauldambra/bash_vs_powershell). Both PowerShell and bash are pretty new for me (for anything beyond trivial tasks). Also, I can count on the fingers of one hand the number of times I've had to directly process a large file like this so I might be doing something naive. As a result I'd really welcome feedback! 
 
 <table class="table">
   <thead>
@@ -344,7 +344,7 @@ You can see the code I ran [on github](https://github.com/pauldambra/bash_vs_pow
 
 PowerShell runs stably on Mac OS. And while it is slower than Python (for the given task) it runs significantly faster than bash.
 
-This was actually pretty good fun. Both bash and powershell are more complex than I imagined but not as hard to write as I thought. That said I _really_ missed being able to write tests - especially when the runs to prove the scripts against the full dataset took tens of minutes.
+This was actually pretty good fun. Both bash and PowerShell are more complex than I imagined but not as hard to write as I thought. That said I _really_ missed being able to write tests - especially when the runs to prove the scripts against the full dataset took tens of minutes.
 
 If you're at a windows shop and already have PowerShell chops this could be a useful way to begin to introduce linux into the environment without having to learn a whole new toolchain all at once.
 
