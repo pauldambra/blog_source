@@ -198,7 +198,7 @@ description: a dog advent calendar
 
   <main class="calendar"></main>
 
-  <div class="zoom" hidden><img alt=""></div>
+  <div class="zoom" hidden></div>
 
   <script>
     const pictures = {
@@ -247,7 +247,7 @@ description: a dog advent calendar
           opened.add(day);
           localStorage.setItem(openedKey, JSON.stringify([...opened]));
         } else if (picture) {
-          zoom.querySelector('img').src = picture;
+          zoom.innerHTML = `<img src="${picture}" alt="Yoko, day ${day}">`;
           zoom.hidden = false;
         }
       });
