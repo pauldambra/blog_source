@@ -16,14 +16,10 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           bundler-cache: true
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "lts/*"
-      - name: build site
-        run: |
-          npm ci
-          npm run css
-          bundle exec jekyll build
+      - name: build site so root-relative links resolve
+        run: bundle exec jekyll build
+      # checks the markdown, not the built html: lychee's html parser stops
+      # at the `n<o.length` in the PostHog snippet and misses every link after it
       - name: check links
         id: lychee
         uses: lycheeverse/lychee-action@v2
@@ -34,7 +30,7 @@ jobs:
             --accept 200..=299,403,429
             --max-concurrency 8
             --timeout 30
-            '_site/**/*.html'
+            '_posts/*.md' '_weeknotes/*.md' '_dear_diary_year_one/*.md'
           output: lychee-report.md
           jobSummary: true
           fail: true
