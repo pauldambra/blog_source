@@ -178,7 +178,7 @@ Equally, watch out for _never_ replacing decisions you've outgrown. There's a lo
 
 [Jessica Kerr talks about "downhill invention, uphill analysis"](https://www.youtube.com/watch?v=Lp-Xqj8wSMg) from [Vehicles by Valentino Braitenberg](https://mitpress.mit.edu/books/vehicles). Explaining that it is easier to think about how to replace a system than it is to think about how it works. And, so, we naturally tend to think that systems we inherit are bad, and the ones that we replace them with are good
 
-![the different styles of the same thing meme, one thing drawn in multiple styles](/images/actual_different_styles_meme_by_zeurel-d38c306.png){: loading="lazy"}{:loading="lazy"}
+![the different styles of the same thing meme, one thing drawn in multiple styles](/images/actual_different_styles_meme_by_zeurel-d38c306.jpg){: loading="lazy"}{:loading="lazy"}
 
 ## What is it?
 
