@@ -8,7 +8,7 @@ category: "Tortured Metaphors"
 tags: [design, clean-code, metaphor]
 ---
 
-During [Kevin Rutherford's guided discussion on clean code at Agile Manchester 2017](https://agilemanchester.net/2017/sessions/index.php?session=200) we talked briefly about whether there was a difference between 'cleaning code' and 'clean code'.
+During [Kevin Rutherford's guided discussion on clean code at Agile Manchester 2017](https://web.archive.org/web/20180117093730/http://agilemanchester.net:80/2017/sessions/index.php?session=200) we talked briefly about whether there was a difference between 'cleaning code' and 'clean code'.
 
 I suggested that I might expect to have to make code dirtier on the road to making it cleaner. Being of the opinion that  sometimes you need to add duplication in order to see your way to removing it.
 

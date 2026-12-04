@@ -136,7 +136,7 @@ I didn't want to read both Year filter values in order to send the (currently) t
 
 That does mean that the `PayTable` subscriber to this message had to change how it handled the message.
 
-[React Add-ons](http://facebook.github.io/react/docs/addons.html) (which it turns out is an awesome thing) has an update helper which is used to [merge](http://facebook.github.io/react/docs/update.html#shallow-merge) the newly received filterBounds into the existing state.
+[React Add-ons](https://web.archive.org/web/20150221043611/http://facebook.github.io:80/react/docs/addons.html) (which it turns out is an awesome thing) has an update helper which is used to [merge](https://web.archive.org/web/20150222171728/http://facebook.github.io:80/react/docs/update.html) the newly received filterBounds into the existing state.
 
 ```JS
 //the paytable now does
@@ -184,7 +184,7 @@ If you don't Gulp this says grab all of the javascript files in the tests folder
 
 # 3. Actually have some tests
 
-I had to `npm install` [jsdom](https://github.com/tmpvar/jsdom) since React has to have a DOM to work against. And then figure out (read largely copy from other people on the Google) how to have React render into that DOM. The secret-sauce was in the [React.addons.TestUtils](http://facebook.github.io/react/docs/test-utils.html) which continues the React.addons reign of awesome.
+I had to `npm install` [jsdom](https://github.com/tmpvar/jsdom) since React has to have a DOM to work against. And then figure out (read largely copy from other people on the Google) how to have React render into that DOM. The secret-sauce was in the [React.addons.TestUtils](https://web.archive.org/web/20150221231615/http://facebook.github.io:80/react/docs/test-utils.html) which continues the React.addons reign of awesome.
 
 The end result (snipped a little for clarity) was:
 

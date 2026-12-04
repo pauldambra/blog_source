@@ -98,7 +98,7 @@ Serverless continues this journey. [It doesn't mean there aren't _any_ servers.]
 
 Before I started this I was conflating "Serverless" with "Functions-as-a-service" (FaaS).
 
-FaaS is a system where a utility compute provider runs arbitrary code on your behalf in response to events occurring. [No virtual machine, No network config, no capacity planning](https://youtu.be/SKAqmqVQ700?t=1m3s). Think AWS Lambda or Azure Functions.
+FaaS is a system where a utility compute provider runs arbitrary code on your behalf in response to events occurring. No virtual machine, No network config, no capacity planning. Think AWS Lambda or Azure Functions.
 
 Serverless _implies_ event-driven!
 

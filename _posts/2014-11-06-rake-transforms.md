@@ -78,7 +78,7 @@ So...
 # YAML
 
 YAML or YAML Ain't Markup Language is a ["human friendly data serialization
-  standard for all programming languages."](https://www.yaml.org/). There's more to learn about [yaml in ruby here](http://yaml4r.sourceforge.net/doc/)
+  standard for all programming languages."](https://www.yaml.org/). There's more to learn about [yaml in ruby here](https://web.archive.org/web/20141121163647/http://yaml4r.sourceforge.net:80/doc/)
 
 For each build config add a yaml file. In this example case I added a release.yaml file to the Build/templates folder:
 

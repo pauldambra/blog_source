@@ -8,7 +8,7 @@ category: kata
 tags: [c#, kata, tdd, learning]
 ---
 
-I love C# but while we're trying to beat our deployment process into submission at work I'm only really writing Ruby and PowerShell. So when a [few](http://silkandspinach.net/2014/11/08/the-happy-numbers-kata/), [different](http://silkandspinach.net/2014/11/13/happy-numbers-again-spoilers/) [articles](http://www.ryanwgough.com/blog/happy_numbers.html) about the Happy Numbers kata turned up on my twitter feed and I found myself with a large whisky and a sleeping family I thought I'd have a go.
+I love C# but while we're trying to beat our deployment process into submission at work I'm only really writing Ruby and PowerShell. So when a [few](https://web.archive.org/web/20141130185343/http://silkandspinach.net/2014/11/08/the-happy-numbers-kata/), [different](https://web.archive.org/web/20141204214240/http://silkandspinach.net/2014/11/13/happy-numbers-again-spoilers/) [articles](https://web.archive.org/web/20260714130600/https://www.ryanwgough.com/blog/happy_numbers.html) about the Happy Numbers kata turned up on my twitter feed and I found myself with a large whisky and a sleeping family I thought I'd have a go.
 
 The Happy Numbers kata is defined as
 
@@ -24,7 +24,7 @@ The Happy Numbers kata is defined as
 
 There is more info on [what a Happy Number is on wikipedia](https://en.wikipedia.org/wiki/Happy_number).
 
-The second link [above](http://silkandspinach.net/2014/11/13/happy-numbers-again-spoilers/) has some spoilers in. Particularly that the order of the numbers doesn't matter, and that zeroes don't matter. I did previously rediscover that the order that you add numbers doesn't matter when working on some insurance software a few years back (although it took me a while :annoyedwithselfemoticon:) so let's be kind to me and assume I'd have got there on my own if I hadn't read the article first (although it was a _large_ whisky).
+The second link [above](https://web.archive.org/web/20141204214240/http://silkandspinach.net/2014/11/13/happy-numbers-again-spoilers/) has some spoilers in. Particularly that the order of the numbers doesn't matter, and that zeroes don't matter. I did previously rediscover that the order that you add numbers doesn't matter when working on some insurance software a few years back (although it took me a while :annoyedwithselfemoticon:) so let's be kind to me and assume I'd have got there on my own if I hadn't read the article first (although it was a _large_ whisky).
 
 After writing a couple of tests:
 
@@ -297,7 +297,7 @@ around *SEVEN AND A HALF MILLION NUMBERS* in those five seconds. Yes, they're no
 
 # So...
 
-I thought the Happy Numbers kata would be a little diversion for an evening but the addition of a five second limit suggested [in Kevin Rutherford's post](http://silkandspinach.net/2014/11/08/the-happy-numbers-kata/) made for a really interesting challenge.
+I thought the Happy Numbers kata would be a little diversion for an evening but the addition of a five second limit suggested [in Kevin Rutherford's post](https://web.archive.org/web/20141130185343/http://silkandspinach.net/2014/11/08/the-happy-numbers-kata/) made for a really interesting challenge.
 <!--alex ignore ball --->
 I don't tend to work on problems that lead me to need to optimise as heavily as I have done here. That meant I had to think very differently about what I was doing and that's always a good thing (I think). Although it has lead to some pretty ugly code. Maybe after a little rest I'll see if I can keep the performance and make it smell less - it's definitely ended up as a ball of mud!
 

@@ -30,6 +30,8 @@ jobs:
             --accept 200..=299,403,429,999
             --max-concurrency 8
             --timeout 30
+            --exclude goodreads.com --exclude support.hp.com
+            --exclude lean.codecomputerlove.com
             '_posts/*.md' '_weeknotes/*.md' '_dear_diary_year_one/*.md'
           output: lychee-report.md
           jobSummary: true

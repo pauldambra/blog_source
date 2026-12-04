@@ -133,7 +133,7 @@ and after a bit of fangling to build out the (admittedly ugly) page:
 
 ![screenshot of the built page](https://3.bp.blogspot.com/-52O3oytmg_E/Uy7SVJgQ-JI/AAAAAAAAPg4/jNbYLNIcXI8/s1600/home-one.png){: loading="lazy"}{:loading="lazy"}
 
-The code for this page can be found [tagged on github](https://github.com/pauldambra/omniclopse/tree/v0.1) and at this point there's nothing groundbreaking (nor should there be). You can visit the site [here on Heroku](http://omniclopse-v0-1.herokuapp.com/).
+The code for this page can be found [tagged on github](https://github.com/pauldambra/omniclopse/tree/v0.1) and at this point there's nothing groundbreaking (nor should there be). It used to run on Heroku, until Heroku ended free apps in 2022.
 
 There are bits of the page HTML that I'm not happy with but that can be changed as the site work progresses.
 

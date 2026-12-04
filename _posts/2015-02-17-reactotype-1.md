@@ -10,7 +10,7 @@ tags: [learning, react, js, series]
 
 #### part one because I've got a feeling this is a topic about which I'll be able to bang on.
 
-[React JS](http://facebook.github.io/react/index.html) was made by Facebook to be the V in MVC. In other words, it only deals with the UI. It's sold as being fast - both for performance and development. A contentious part of React is that it mushes JS and HTML together... More specifically, you put HTML _inside_ the JS and not vice versa.
+[React JS](https://web.archive.org/web/20150218125109/http://facebook.github.io:80/react/index.html) was made by Facebook to be the V in MVC. In other words, it only deals with the UI. It's sold as being fast - both for performance and development. A contentious part of React is that it mushes JS and HTML together... More specifically, you put HTML _inside_ the JS and not vice versa.
 
 <!--more-->
 
@@ -34,7 +34,7 @@ It seems like the cool-kids hold the position we should ditch everything for Rea
 
 Most of my front-end work for the last eight months and most for the foreseeable future is data-visualisation heavy so, that's what I wanted to riff on.
 <!--alex ignore gross --->
-I grabbed some data on the gender pay gap in the UK from the [Annual Survey of Hours and Earnings, 2014 Provisional Results.](http://www.ons.gov.uk/ons/dcp171778_385428.pdf) And decided to use a simplified version of [the source for Figure 8](http://www.ons.gov.uk/ons/rel/ashe/annual-survey-of-hours-and-earnings/2014-provisional-results/chd-8-gpg.xls). Showing the gender pay gap for median gross hourly earnings (excluding overtime), UK, April 1997 to 2014
+I grabbed some data on the gender pay gap in the UK from the [Annual Survey of Hours and Earnings, 2014 Provisional Results.](https://web.archive.org/web/20150319215242/http://www.ons.gov.uk/ons/dcp171778_385428.pdf) And decided to use a simplified version of [the source for Figure 8](https://web.archive.org/web/20150505101414/http://www.ons.gov.uk/ons/rel/ashe/annual-survey-of-hours-and-earnings/2014-provisional-results/chd-8-gpg.xls). Showing the gender pay gap for median gross hourly earnings (excluding overtime), UK, April 1997 to 2014
 <!--alex ignore daughters-sons --->
 Now to represent as a table and a chart so a good starting point. Plus I've got three daughters so, it's a subject close to my heart.
 
@@ -136,7 +136,7 @@ module.exports = PayTable;
 
 So...
 `/** @jsx React.DOM */`
-This is so that the [JSX magic](http://facebook.github.io/react/docs/jsx-in-depth.html) can turn this into real JavaScript. JSX is the thing that let's you mix HTML into your JS.
+This is so that the [JSX magic](https://web.archive.org/web/20150219064103/http://facebook.github.io:80/react/docs/jsx-in-depth.html) can turn this into real JavaScript. JSX is the thing that let's you mix HTML into your JS.
 
 Looking at the code that creates a table row.
 

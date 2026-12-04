@@ -8,7 +8,7 @@ category: "serverless"
 tags: ["serverless", "series", "events", "eventdriven"]
 ---
 
-After describing event-driven and serverless systems in [part one](/2018/02/serverless-1.html) it is time to write some code. Well, almost. The first task is a [walking skeleton](http://alistair.cockburn.us/Walking+skeleton): some code that runs on production infrastructure to prove we could have a CI pipeline.
+After describing event-driven and serverless systems in [part one](/2018/02/serverless-1.html) it is time to write some code. Well, almost. The first task is a [walking skeleton](https://web.archive.org/web/20171205050356/http://alistair.cockburn.us/Walking+skeleton): some code that runs on production infrastructure to prove we could have a CI pipeline.
 
 I think I'll roll my AWS credentials pretty frequently now - since I can't imagine I'll get through this series without leaking my keys somehow
 
@@ -40,7 +40,7 @@ The [Serverless Application Model or SAM](https://github.com/awslabs/serverless-
 
 AWS lambda now runs many awesome languages (NodeJS, Python, C#, Java, and Go). I 💖 JavaScript and have already experimented a few times over the last few years with NodeJS in Lambda. So will write the application in Node.
 
-There are a number of frameworks that sit on top of AWS Lambda and API Gateway. Such as [Claudia.js](https://claudiajs.com/) or [Serverless](https://serverless.com/). But I didn't want any of the details hidden away from me so haven't investigated them at all (which may be cutting off my arm to spite my face).
+There are a number of frameworks that sit on top of AWS Lambda and API Gateway. Such as [Claudia.js](https://web.archive.org/web/20180224043228/https://claudiajs.com/) or [Serverless](https://serverless.com/). But I didn't want any of the details hidden away from me so haven't investigated them at all (which may be cutting off my arm to spite my face).
 
 ## The eventstream
 

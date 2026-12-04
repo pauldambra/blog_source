@@ -44,7 +44,7 @@ I love the [XP simplicity rules](https://wiki.c2.com/?XpSimplicityRules) for gui
 
 I like that they're in tension with each other. 
 
-I've added them to my [AGENTS.md](https://github.com/pauldambra/dotfiles/blob/main/ai/CLAUDE.md) and if it forgets I can prompt it "hey, apply the simplicity rules".
+I've added them to my [AGENTS.md](https://github.com/pauldambra/dotfiles/blob/main/ai/AGENTS.md) and if it forgets I can prompt it "hey, apply the simplicity rules".
 
 Often the change it makes is the one I would have manually made.
 
@@ -56,7 +56,7 @@ I've been working on super complex, tricky to find memory leak problems. I would
 
 And while it's working on the next step I can be improving my investigation, or catching up on Slack, or taking my kids to school. 
 
-I don't feel like I've lost anything by not (always) typing out the code directly. And since [I taught the robot some extreme programming techniques](https://github.com/pauldambra/dotfiles/blob/main/ai/CLAUDE.md), i find i don't need to re-work much at all.
+I don't feel like I've lost anything by not (always) typing out the code directly. And since [I taught the robot some extreme programming techniques](https://github.com/pauldambra/dotfiles/blob/main/ai/AGENTS.md), i find i don't need to re-work much at all.
 
 I genuinely didn't think I'd switch this much... and like all sticky tools I didn't have to think about it. The tool hooked me.
 
