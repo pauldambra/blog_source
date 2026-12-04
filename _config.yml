@@ -20,9 +20,7 @@ exclude:
   - .idea
   - .jekyll-cache
   - .nvmrc
-  - .remark*
   - .ruby-version
-  - .spelling
   - .vscode
   - Gemfile
   - Gemfile.lock
