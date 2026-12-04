@@ -14,7 +14,7 @@ tags: [series, blog, recursion, testing, jekyll, travisci]
     This post is part of a series on improving this blog #recursion
   </h1>
   <div class="flex flex-row">
-    <div class="flex-grow">
+    <div class="grow">
       <a href="/2017/generating-static-amp.html">Previous Post</a>
     </div>
   </div>

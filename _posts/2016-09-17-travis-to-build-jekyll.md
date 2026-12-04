@@ -11,16 +11,16 @@ tags: [travisci, jekyll, recursion, blog, series]
 <aside class=""mb-2 ml-4 border-l-2 border-l-sky-700 pl-1"">
 	<h1 class="text-base">This post is part of a series on improving this blog #recursion</h1>
 	<div class="flex flex-row">
-		<div class="flex-grow"></div>
-		<div class="flex-grow content-end">
+		<div class="grow"></div>
+		<div class="grow content-end">
 			<a href="/structured-data-with-jekyll.html">Next Post</a>
 		</div>
 	</div>
 </aside>
 
-I recently had a conversation where I said that I couldn't build an AMP version of my blog because I use Github Pages to build and serve it. Github don't allow any Jekyll plugins to run.
+I recently had a conversation where I said that I couldn't build an AMP version of my blog because I use GitHub Pages to build and serve it. GitHub don't allow any Jekyll plugins to run.
 
-Later that day my subconscious prompted me to realise that, since Github pages will serve static HTML quite happily, I could use Travis CI to build a Github repository that held the source for the blog and push the static output to a second repository that Github would publish as is.
+Later that day my subconscious prompted me to realise that, since GitHub pages will serve static HTML quite happily, I could use Travis CI to build a GitHub repository that held the source for the blog and push the static output to a second repository that GitHub would publish as is.
 
 <!--more-->
 
@@ -28,11 +28,11 @@ Later that day my subconscious prompted me to realise that, since Github pages w
 
 <!--alex ignore hooks --->
 
-[Travis](https://travis-ci.org/) is an online continuous integration system that hooks very neatly into Github. It's free for open source projects and adds build status to commits. It can be set to automatically build pull requests and adds output to those PRs so that people can see if it is safe to merge a request without building it locally themselves
+[Travis](https://travis-ci.org/) is an online continuous integration system that hooks very neatly into GitHub. It's free for open source projects and adds build status to commits. It can be set to automatically build pull requests and adds output to those PRs so that people can see if it is safe to merge a request without building it locally themselves
 
-![Travis integrates with Github](/images/integrates-with-github.png){: loading="lazy"}{:loading="lazy"}
+![Travis integrates with GitHub](/images/integrates-with-github.png){: loading="lazy"}{:loading="lazy"}
 
-Travis is configured by placing a YAML file in the root of the project. You can place commands directly into the config file but I prefer to put those commands in a script file - that way you can run them locally to confirm the steps _should_ work before pushing the YAML file to Github for Travis to detect.
+Travis is configured by placing a YAML file in the root of the project. You can place commands directly into the config file but I prefer to put those commands in a script file - that way you can run them locally to confirm the steps _should_ work before pushing the YAML file to GitHub for Travis to detect.
 
 Continuous integration is the process of automating build and verification of your software. It's they way you avoid having to say "Works on my machine. ¯\_(ツ)\_/¯". I <3 CI so being able to fold it into my hobby workflow like this is super satisfying.
 
@@ -40,7 +40,7 @@ Continuous integration is the process of automating build and verification of yo
 
 <!--alex ignore host-hostess --->
 
-I decided to have one repository called `blog_source` which would build the static site into a folder. And a second repository (the original one `pauldambra.github.io`) that would host the actual site. Previously I pushed the jekyll source to that repository for Github to build now I'll be pushing HTML for Github to host.
+I decided to have one repository called `blog_source` which would build the static site into a folder. And a second repository (the original one `pauldambra.github.io`) that would host the actual site. Previously I pushed the jekyll source to that repository for GitHub to build now I'll be pushing HTML for GitHub to host.
 
 The process will be:
 
@@ -95,9 +95,9 @@ These first steps are relatively straightforward.
 - finally run the jekyll build
   - I'm accepting the default output location of \_site to simplify things
 
-The only 'complicated' bit here is the DEPLOY_BLOG_TOKEN environment variable that is being used to authenticate against Github.
+The only 'complicated' bit here is the DEPLOY_BLOG_TOKEN environment variable that is being used to authenticate against GitHub.
 
-# Github Personal Access Tokens
+# GitHub Personal Access Tokens
 
 Personal access tokens act in-place of passwords for github resources. You can limit what permissions those tokens have. Generating different tokens for different uses so you can delete them if you suspect they have been compromised.
 
@@ -174,7 +174,7 @@ function deploy {
 
 Travis adds several convenience environment variables two of which which can be checked here to confirm that we don't want to deploy pull requests or branches other than master.
 
-Then the script ensures that the commit is identified and has a message that can be tracked back to this Travis build. Before pushing to Github.
+Then the script ensures that the commit is identified and has a message that can be tracked back to this Travis build. Before pushing to GitHub.
 
 # Finally
 

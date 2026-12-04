@@ -1,145 +1,163 @@
 ---
 ---
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
 
-body {
-  font-family: "Khula", sans-serif;
-}
-
-h1 {
-  font-size: 2rem;
-  margin-top: 0.25rem;
-  font-weight: bolder;
-}
-h2 {
-  font-size: 1.5rem;
-  margin-top: 0.25rem;
-  font-weight: bolder;
-}
-h3 {
-  font-size: 1.25rem;
-  margin-top: 0.25rem;
-  font-weight: bold;
-}
-
-hr {
-  clear: both;
-}
-
-p,
-ul {
-  word-wrap: break-word;
-  margin-bottom: 1rem;
-}
-
-li {
-  margin-left: 0.5rem;
-  @apply list-disc list-inside;
-}
-
-body > header {
-  background-image: url("/images/cardboard.jpg");
-}
-@media (max-width: 600px) {
-  body > header {
-    background-position: -400px -23px;
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
   }
 }
 
-@media (max-width: 778px) {
-  body > header {
-    height: 370px;
+@layer components {
+  body {
+    font-family: "Khula", sans-serif;
   }
-}
 
-@media (min-width: 778px) {
-  body > header {
-    min-height: 350px;
+  h1 {
+    font-size: 2rem;
+    margin-top: 0.25rem;
+    font-weight: bolder;
   }
-}
-
-@media (min-width: 984px) {
-  body > header {
-    background-size: 100%;
+  h2 {
+    font-size: 1.5rem;
+    margin-top: 0.25rem;
+    font-weight: bolder;
   }
-}
-
-@media (min-width: 1440px) {
-  body > header {
-    height: 600px;
+  h3 {
+    font-size: 1.25rem;
+    margin-top: 0.25rem;
+    font-weight: bold;
   }
-}
 
-@media (max-height: 320px) {
-  body > header {
-    height: 250px;
+  hr {
+    clear: both;
   }
-}
 
-img {
-  display: block;
-  max-width: 1000px;
-  width: 100%;
-  margin: auto;
-}
+  p,
+  ul {
+    word-wrap: break-word;
+    margin-bottom: 1rem;
+  }
 
-img + img {
-  margin-top: 1rem;
-}
+  li {
+    margin-left: 0.5rem;
+    @apply list-disc list-inside;
+  }
 
-blockquote {
-  padding: 5px 10px;
-  margin: 0 0 20px;
-  border-left: 5px solid #eee;
-}
+  body > header {
+    background-image: url("/images/cardboard.jpg");
+  }
+  @media (max-width: 600px) {
+    body > header {
+      background-position: -400px -23px;
+    }
+  }
 
-.excerpt .series {
-  display: none;
-}
+  @media (max-width: 778px) {
+    body > header {
+      height: 370px;
+    }
+  }
 
-.highlight {
-  overflow-x: scroll;
-}
+  @media (min-width: 778px) {
+    body > header {
+      min-height: 350px;
+    }
+  }
 
-article > header {
-  @apply mb-2;
-}
+  @media (min-width: 984px) {
+    body > header {
+      background-size: 100%;
+    }
+  }
 
-a {
-  @apply underline;
-}
+  @media (min-width: 1440px) {
+    body > header {
+      height: 600px;
+    }
+  }
 
-article .post {
-  overflow-x: auto;
-}
+  @media (max-height: 320px) {
+    body > header {
+      height: 250px;
+    }
+  }
 
-article .post table {
-  @apply w-full border-collapse text-[0.9375rem] leading-snug;
-  margin-top: 1rem;
-  margin-bottom: 1.5rem;
-  border: 1px solid rgb(229 231 235);
-}
+  img {
+    display: block;
+    max-width: 1000px;
+    width: 100%;
+    margin: auto;
+  }
 
-article .post thead {
-  @apply bg-gray-100;
-}
+  img + img {
+    margin-top: 1rem;
+  }
 
-article .post th,
-article .post td {
-  @apply border border-gray-200 px-3 py-2 align-top text-left;
-}
+  blockquote {
+    padding: 5px 10px;
+    margin: 0 0 20px;
+    border-left: 5px solid #eee;
+  }
 
-article .post th {
-  @apply font-semibold text-gray-800;
-}
+  .excerpt .series {
+    display: none;
+  }
 
-article .post td {
-  @apply text-gray-900;
-}
+  .highlight {
+    overflow-x: scroll;
+  }
 
-article .post tbody tr:hover {
-  @apply bg-gray-50;
+  article > header {
+    @apply mb-2;
+  }
+
+  a {
+    @apply underline;
+  }
+
+  article .post {
+    overflow-x: auto;
+  }
+
+  article .post table {
+    @apply w-full border-collapse text-[0.9375rem] leading-snug;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid rgb(229 231 235);
+  }
+
+  article .post thead {
+    @apply bg-gray-100;
+  }
+
+  article .post th,
+  article .post td {
+    @apply border border-gray-200 px-3 py-2 align-top text-left;
+  }
+
+  article .post th {
+    @apply font-semibold text-gray-800;
+  }
+
+  article .post td {
+    @apply text-gray-900;
+  }
+
+  article .post tbody tr:hover {
+    @apply bg-gray-50;
+  }
 }

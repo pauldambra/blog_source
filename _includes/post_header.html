@@ -3,7 +3,7 @@
     <div class="date">{{ page.date | date: "%a %b %d %Y" }}</div>
     <h1 class="title leading-10 pt-2 mb-0 mt-1">{{ page.title }}</h1>
   </div>
-  <div class="meta flex-grow flex flex-row">
+  <div class="meta grow flex flex-row">
     <div class="share-this flex self-end space-x-2">
       <a
         id="facebook-share-link"
@@ -36,7 +36,7 @@
         />
       </a>
     </div>
-    <div class="more-like-this text-right content-end flex-grow">
+    <div class="more-like-this text-right content-end grow">
       <a
         class="post-metadata"
         href="/categories.html#{{ page.category | slugify }}"

@@ -3,7 +3,7 @@ title: "Adding Structured Data to a Jekyll site"
 layout: "post"
 permalink: "/structured-data-with-jekyll.html"
 date: "2016-09-20 17:00:00"
-description: "how to add structured data to a jekyll site"
+description: "how to add structured data to a Jekyll site"
 category: "Structured Data"
 tags: [jekyll, recursion, seo, json+ld]
 ---
@@ -13,10 +13,10 @@ tags: [jekyll, recursion, seo, json+ld]
 		This post is part of a series on improving this blog #recursion
 	</h1>
 	<div class="flex flex-row">
-		<div class="flex-grow">
+		<div class="grow">
 			<a href="/using-travis-to-build-jekyll.html">Previous Post</a>
 		</div>
-		<div class="flex-grow content-end">
+		<div class="grow content-end">
       <a href="/2017/testing-static-sites.html">Next Post</a>
 		</div>
 	</div>

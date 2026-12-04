@@ -13,10 +13,10 @@ tags: [series, blog, recursion, AMP, jekyll]
     This post is part of a series on improving this blog #recursion
   </h1>
   <div class="flex flex-row">
-    <div class="flex-grow">
+    <div class="grow">
       <a href="/2017/testing-static-sites.html">Previous Post</a>
     </div>
-    <div class="flex-grow content-end">
+    <div class="grow content-end">
       <a href="/2017/testing-meaning.html">Next Post</a>
     </div>
   </div>
